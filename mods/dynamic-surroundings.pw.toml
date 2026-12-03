@@ -1,16 +1,21 @@
-filename = 'DynamicSurroundings-1.12.2-3.6.3.jar'
+filename = 'dynamicsurroundings-forge-1.12.2-4.0.1.jar'
 name = 'Dynamic Surroundings'
 side = "both"
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.12.2' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'DynamicSurroundings-1.12.2-3.6.3.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'dynamicsurroundings-forge-1.12.2-4.0.1.jar'
 
 [download]
-hash = '62fc23aa49ba392f4bbeb14ff0aae276ff3a27f4'
+hash = '42187c3f3b41f4020adb59a7597adf783b26e37c'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
+
 [update.curseforge]
-file-id = 3497269
+file-id = 9973888
 project-id = 238891
+
+[[x-prismlauncher-dependencies]]
+addonId = '307806'
+type = 'REQUIRED'

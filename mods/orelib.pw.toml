@@ -1,16 +1,18 @@
-filename = 'OreLib-1.12.2-3.6.0.1.jar'
-name = 'OreLib'
+filename = 'orelib-forge-1.12.2-3.6.0.2.jar'
+name = 'OreLib Support Mod'
 side = "both"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.12.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'OreLib-1.12.2-3.6.0.1.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'orelib-forge-1.12.2-3.6.0.2.jar'
 
 [download]
-hash = '5debb0481552c54bb6ad72d56b05b31d92e2f5d8'
+hash = '192f4a91e8a21a8bf6211e8e84f699dc21ba9f83'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
+
 [update.curseforge]
-file-id = 2820815
+file-id = 9955022
 project-id = 307806

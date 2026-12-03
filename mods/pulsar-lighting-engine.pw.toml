@@ -1,18 +1,19 @@
-filename = 'pulsar-0.7.3-beta.jar'
+filename = 'pulsar-0.7.5-beta.jar'
 name = 'Pulsar Lighting Engine'
 side = "both"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.12.2' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '0.7.3-beta'
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '0.7.5-beta'
 
 [download]
-hash = '7319fe8be86784823b875004372f265f712a24ffdc8ffc4aff2d76acef634dd6136a79927d7b44d8ae43a084b4bd976a726b81a49a8f49106712cdb41dfa8ac9'
+hash = '21e3a4b90e26697dfc5033e0d721268643505f6cfb929621897a34e6d74fed5501e1596a8a3d7389f5270c426e4b954fd2c3162d967e1c456e23abecc864def0'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/gs7RbryI/versions/rLhUsZXJ/pulsar-0.7.3-beta.jar'
+url = 'https://cdn.modrinth.com/data/gs7RbryI/versions/3iMOng3X/pulsar-0.7.5-beta.jar'
 
 [update.modrinth]
 mod-id = 'gs7RbryI'
-version = 'rLhUsZXJ'
+version = '3iMOng3X'

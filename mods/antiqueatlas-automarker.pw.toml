@@ -1,20 +1,25 @@
-filename = 'AntiqueAtlasAutoMarker-1.6.1.4.jar'
+filename = 'AntiqueAtlasAutoMarker-1.6.2.1.jar'
 name = 'AntiqueAtlasAutoMarker'
 side = "both"
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.12.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.6.1.4'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.6.2.1'
 
 [download]
-hash = '09616199366178bd6ad57d9ee2f8ad88cf0bbfca03b6660fe51803ad3b7a04bcf8335d247dea0c4e4246acbbf1f00a517d4d415372fbe2bc118c0b99752e3551'
+hash = '4bfb894cb0d78b4c4e9be7722efc40f48dfd7f5dca8ba8379f474736c474677bc9a81810024da098028ed7be2b9d75affcf4ab652c9a2e6880ff47110da0a599'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/DkjIVFYv/versions/ulu6e1GB/AntiqueAtlasAutoMarker-1.6.1.4.jar'
+url = 'https://cdn.modrinth.com/data/DkjIVFYv/versions/pFuwQDaF/AntiqueAtlasAutoMarker-1.6.2.1.jar'
 
 [update.modrinth]
 mod-id = 'DkjIVFYv'
-version = 'ulu6e1GB'
+version = 'pFuwQDaF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lg9jPUKf'
+type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'e00stJKZ'
