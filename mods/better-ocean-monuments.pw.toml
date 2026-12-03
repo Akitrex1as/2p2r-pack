@@ -1,24 +1,25 @@
-filename = 'bettermonuments-1.4.0-forge-1.12.2.jar'
+filename = 'bettermonuments-1.11.1-forge-1.12.2.jar'
 name = 'Better Monuments'
 side = "both"
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.12.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Better Monuments 1.4.0 (Forge 1.12.2)'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Better Monuments 1.11.1 (Forge 1.12.2)'
 
 [download]
-hash = '09abb033dba0f0b2332fdf5621b1c96e0ffe1bf9'
+hash = '2b623c0b4b9381722007870752bed81866ef9963'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 9813392
+file-id = 9952872
 project-id = 1743609
 
 [[x-prismlauncher-dependencies]]
-addonId = '1749059'
+addonId = '1785763'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '1785763'
+addonId = '1749059'
 type = 'REQUIRED'
