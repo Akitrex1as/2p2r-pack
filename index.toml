@@ -94,7 +94,7 @@ hash = "47d1a0fdfa06cb79e3bfac7665a0483c297022071df57fc7283bca96d4ff1c53"
 
 [[files]]
 file = "config/Stacksize.cfg"
-hash = "8083e404c8d516f9099a3e8cf71b7022c2dd8d6e1b221dabafaf3808d57ebc8c"
+hash = "9b415c4e748a2457c785ec69cd59b9417d3062759cc622a523e4bbf43534b80e"
 
 [[files]]
 file = "config/Universal Tweaks - Bugfixes.cfg"
@@ -7639,7 +7639,7 @@ hash = "356e2f710601e22aae983b0aaab095dd29610b12d1e586bc13f25a2ea5e5af48"
 
 [[files]]
 file = "scripts/maxstacksize.zs"
-hash = "8c8e8381cab796ff4f82adb67d79a80e75f9cb90f89ac0a916c7c7f1a46eb1e2"
+hash = "bbf3cfbcce9cf31755d1e1e43ff3e0e0ad1a7a38b147a5a33370df21ca27f53a"
 
 [[files]]
 file = "scripts/newcontent.zs"
