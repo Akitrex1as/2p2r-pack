@@ -6007,7 +6007,7 @@ metafile = true
 
 [[files]]
 file = "mods/pulsar-lighting-engine.pw.toml"
-hash = "e429cb8021204df5f357e914dfe40e86433fe7c1b4b24ff96fa65f64e99d056b"
+hash = "e811680a6afd99ef5fd71f8a7b183fcf4deb9a82848380b50bfd77f19da97a95"
 metafile = true
 
 [[files]]
