@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "0d08dc60ced006ef71e0cbed3c947fd46611b1e47be54c2abb8f3e76a4c31ea4"
+hash = "528ecd316b0b94a6e67489d81678e12ad77c19cd9165f7959ad7dd62abb5be26"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
@@ -7668,3 +7668,16 @@ hash = "80c08457971e4a61c766a93f229cc8c5728cdeab9078ae5a5ee674896e3ace1e"
 [[files]]
 file = "scripts/vacuum_torches.zs"
 hash = "9c13ca836d485e7e4d820ae5b21c0a31159cdb5df20f06b08e4bec8db60a16a1"
+
+[[files]]
+file = "resources/celeritasextra/lang/uk_ua.lang"
+hash = "c20ae3de039e91965da7b2d7838b0c18ed087c307ef57d5c79c397e63854ceb5"
+
+[[files]]
+file = "resources/moresoundconfig/lang/uk_ua.lang"
+hash = "2b9b499108d8d405fd38716ecdf9439d56d21c9a56fa125f733d697c55a9fd1b"
+
+[[files]]
+file = "mods/sound-device-options.pw.toml"
+hash = "13d25957827bb341188f51c53528390ef1d7e4fcd8e6f99e4a934cb16fcd821d"
+metafile = true

@@ -1,0 +1,264 @@
+# Celeritas Extra 0.11.3 — український переклад для 2P2R
+
+# Сторінки налаштувань
+sodium-extra.option.animations=Анімації
+sodium-extra.option.details=Деталі
+sodium-extra.option.render=Рендеринг
+sodium-extra.option.extras=Додатково
+
+# Анімації
+sodium-extra.option.animations_all.tooltip=Обробляє всі анімації.
+sodium-extra.option.animate_water.tooltip=Обробляє анімацію води.
+sodium-extra.option.animate_lava.tooltip=Обробляє анімацію лави.
+sodium-extra.option.animate_fire.tooltip=Обробляє анімацію вогню.
+sodium-extra.option.animate_portal.tooltip=Обробляє анімацію порталів.
+sodium-extra.option.block_animations=Анімації блоків
+sodium-extra.option.block_animations.tooltip=Обробляє анімації блоків.
+
+# Частинки
+sodium-extra.option.particles_all.tooltip=Обробляє всі частинки.
+sodium-extra.option.rain_splash.tooltip=Показує бризки дощу.
+sodium-extra.option.block_break.tooltip=Обробляє частинки зруйнованих блоків.
+sodium-extra.option.block_breaking.tooltip=Обробляє частинки під час руйнування блоків.
+
+# Деталі
+sodium-extra.option.sky=Небо
+sodium-extra.option.sky.tooltip=Показує небо.
+sodium-extra.option.stars=Зорі
+sodium-extra.option.stars.tooltip=Показує зорі.
+options.total_stars=Густота зір
+options.total_stars.tooltip=Кількість зір на небі. Застосовується після перезавантаження рендерера.
+sodium-extra.option.rain_snow.tooltip=Показує дощ і сніг.
+sodium-extra.option.biome_colors=Кольори біомів
+sodium-extra.option.biome_colors.tooltip=Фарбує траву, листя й воду за біомом.
+sodium-extra.option.sky_colors=Кольори неба
+sodium-extra.option.sky_colors.tooltip=Фарбує небо за біомом.
+options.void_fog=Туман порожнечі
+options.void_fog.tooltip=Туман біля дна світу.
+
+# Рендеринг
+sodium-extra.option.fog_type.atmospheric=Атмосферний туман
+sodium-extra.option.fog_type.atmospheric.tooltip=Туман від атмосфери й погоди.
+sodium-extra.option.fog_start=Початок туману
+sodium-extra.option.fog_start.tooltip=Як близько до гравця починається туман над місцевістю.
+sodium-extra.option.fog_distance=Дальність туману
+sodium-extra.option.fog_distance.tooltip=Дальність туману в чанках. 0 — як дальність прорисовки.
+sodium-extra.option.prevent_shaders=Без шейдерів
+sodium-extra.option.prevent_shaders.tooltip=Не вмикає ванільні шейдерні ефекти (наприклад, викривлення в режимі глядача, коли дивишся очима павука).
+celeritasextra.option.clouds.tooltip=Показує хмари.
+celeritasextra.option.modern_clouds=Сучасні хмари
+celeritasextra.option.modern_clouds.tooltip=Текстура хмар із Minecraft 1.21.6 на звичному рендерері. Текстуру завантажує AssetMover 2.5. Висота, дальність і розмір хмар зберігаються. Поки опція ввімкнена, вона замінює хмари з ресурс-паків. Застосування перезавантажує ресурси.
+sodium-extra.option.cloud_height=Висота хмар
+sodium-extra.option.cloud_height.tooltip=На якій висоті пливуть хмари.
+sodium-extra.option.cloud_distance=Дальність хмар
+sodium-extra.option.cloud_distance.tooltip=Дальність хмар у чанках. 0 — як дальність прорисовки.
+options.cloud_scale=Розмір хмар
+options.cloud_scale.tooltip=Розмір хмар від 0,25× до 4,00×. 1,00× — як у звичайній грі.
+options.mode_cloud_translucency=Прозорість хмар
+options.mode_cloud_translucency.tooltip=Коли хмари стають напівпрозорими. Типово — залежно від висоти хмар. Завжди — хмари завжди напівпрозорі. Ніколи — хмари завжди непрозорі.
+celeritasextra.option.cloud_translucency.default=Типово
+celeritasextra.option.cloud_translucency.always=Завжди
+celeritasextra.option.cloud_translucency.never=Ніколи
+sodium-extra.option.light_updates=Оновлення освітлення
+sodium-extra.option.light_updates.tooltip=Обробляє зміни освітлення. Якщо вимкнути, нові чанки можуть бути освітлені неправильно. Вимикай, лише якщо розумієш наслідки.
+sodium-extra.option.item_frames.tooltip=Показує рамки для предметів.
+moreculling.config.option.itemFrameLODRange=Спрощення рамок
+moreculling.config.option.itemFrameLODRange.tooltip=Далі цієї відстані (у блоках) пласкі предмети в рамках малюються лише лицевим боком, без країв. Мапи й блоки лишаються видимими. 0 — вимкнено. Типово 3 блоки.
+sodium-extra.option.armor_stands.tooltip=Показує стійки для броні.
+sodium-extra.option.paintings.tooltip=Показує картини.
+sodium-extra.option.piston.tooltip=Показує анімацію поршнів.
+sodium-extra.option.beacon_beam=Промінь маяка
+sodium-extra.option.beacon_beam.tooltip=Показує промені маяків.
+sodium-extra.option.limit_beacon_beam_height=Обмежити висоту променя
+sodium-extra.option.limit_beacon_beam_height.tooltip=Промінь маяка не піднімається вище за межу світу.
+sodium-extra.option.enchanting_table_book=Книга стола зачарування
+sodium-extra.option.enchanting_table_book.tooltip=Показує книгу над столом зачарування.
+sodium-extra.option.player_name_tag=Імена гравців
+sodium-extra.option.player_name_tag.tooltip=Показує імена над гравцями.
+sodium-extra.option.item_frame_name_tag=Назви в рамках
+sodium-extra.option.item_frame_name_tag.tooltip=Показує назви предметів у рамках.
+
+# Додатково
+sodium-extra.option.show_fps=Показувати FPS
+sodium-extra.option.show_fps.tooltip=Показує поточний FPS на екрані.
+sodium-extra.option.show_fps_extended=Розширений FPS
+sodium-extra.option.show_fps_extended.tooltip=Поруч із поточним FPS показує середній, а також 1%% і 0,1%% найнижчих.
+sodium-extra.option.show_coordinates=Показувати координати
+sodium-extra.option.show_coordinates.tooltip=Показує координати гравця на екрані.
+celeritasextra.option.show_memory=Використання пам'яті
+celeritasextra.option.show_memory.tooltip=Показує зайняту пам'ять Java у відсотках і в МіБ.
+celeritasextra.option.ignore_reduced_debug_info=Ігнорувати скорочене налагодження
+celeritasextra.option.ignore_reduced_debug_info.tooltip=Показує координати, навіть коли сервер скорочує налагоджувальну інформацію (правило reducedDebugInfo).
+sodium-extra.option.overlay_corner=Кут для показників
+sodium-extra.option.overlay_corner.tooltip=У якому куті екрана показувати FPS, координати й пам'ять.
+sodium-extra.option.text_contrast=Контраст тексту
+sodium-extra.option.text_contrast.tooltip=Вигляд тексту показників. Немає — простий білий текст. Фон — текст на темному тлі, як у F3. Тінь — білий текст із тінню.
+celeritasextra.option.vsync.tooltip=Режим вертикальної синхронізації. Вимк. — без синхронізації, можливі розриви кадру. Увімк. — FPS не перевищує частоту монітора. Адаптивна — синхронізація вмикається лише коли FPS вищий за частоту монітора, щоб менше смикало. Працює, якщо підтримує драйвер відеокарти.
+sodium.extras.options.screen.title=Режим екрана
+sodium.extras.options.screen.desc=У вікні — звичайне вікно. Без рамки — на весь екран, але легко перемикатися Alt+Tab і працювати з кількома моніторами. Повноекранний — монопольний повноекранний режим.
+sodium.extras.options.screen.windowed=У вікні
+sodium.extras.options.screen.borderless=Без рамки
+celeritasextra.option.mod_name_tooltip=Назва мода в підказці
+celeritasextra.option.mod_name_tooltip.tooltip=Внизу підказки кожного предмета показує, з якого він мода.
+sodium-extra.option.steady_debug_hud=Рівномірний екран F3
+sodium-extra.option.steady_debug_hud.tooltip=Оновлює екран F3 з фіксованим інтервалом, а не щокадру.
+sodium-extra.option.steady_debug_hud_refresh_interval=Інтервал оновлення F3
+sodium-extra.option.steady_debug_hud_refresh_interval.tooltip=Як часто оновлюється екран F3 (у тактах).
+sodium-extra.option.toasts=Сповіщення
+sodium-extra.option.toasts.tooltip=Показує спливні сповіщення про досягнення й рецепти.
+sodium-extra.option.advancement_toast=Сповіщення про досягнення
+sodium-extra.option.advancement_toast.tooltip=Показує спливні сповіщення про досягнення.
+sodium-extra.option.recipe_toast=Сповіщення про рецепти
+sodium-extra.option.recipe_toast.tooltip=Показує спливні сповіщення про нові рецепти.
+sodium-extra.option.tutorial_toast=Підказки навчання
+sodium-extra.option.tutorial_toast.tooltip=Показує спливні підказки навчання.
+sodium-extra.option.system_toast=Системні сповіщення
+sodium-extra.option.system_toast.tooltip=Показує системні спливні сповіщення.
+
+# Кути екрана
+sodium-extra.option.overlay_corner.top_left=Угорі ліворуч
+sodium-extra.option.overlay_corner.top_right=Угорі праворуч
+sodium-extra.option.overlay_corner.bottom_left=Унизу ліворуч
+sodium-extra.option.overlay_corner.bottom_right=Унизу праворуч
+
+# Контраст тексту
+sodium-extra.option.text_contrast.none=Немає
+sodium-extra.option.text_contrast.background=Фон
+sodium-extra.option.text_contrast.shadow=Тінь
+
+# Вертикальна синхронізація
+sodium-extra.option.use_adaptive_sync.name=Адаптивна
+
+# Текст на екрані
+sodium-extra.overlay.fps=%s FPS
+sodium-extra.overlay.fps_extended=(сер. %s / 1%% найнижчих %s / 0,1%% найнижчих %s)
+sodium-extra.overlay.coordinates=X: %s, Y: %s, Z: %s
+celeritasextra.overlay.memory=Пам'ять: %s%% (%s / %s МіБ)
+sodium-extra.overlay.light_updates=Оновлення освітлення вимкнено
+
+sodium-extra.option.sun=Сонце
+sodium-extra.option.sun.tooltip=Показує сонце.
+sodium-extra.option.moon=Місяць
+sodium-extra.option.moon.tooltip=Показує місяць.
+moreculling.config.option.signTextCulling=Приховувати текст табличок
+moreculling.config.option.signTextCulling.tooltip=Не малює текст табличок, на які дивишся ззаду. Під час редагування й зблизька текст видно.
+moreculling.config.option.itemFrameMapCulling=Приховувати мапи в рамках
+moreculling.config.option.itemFrameMapCulling.tooltip=Не малює мапи в рамках, на які дивишся ззаду. Спереду мапи видно на будь-якій відстані.
+celeritasextra.option.entity_render_distance=Дальність істот
+celeritasextra.option.entity_render_distance.tooltip=Обмежує дальність, на якій видно істот (у блоках). 0 — як у звичайній грі. Винятки задаються в конфігу.
+celeritasextra.option.tile_entity_render_distance=Дальність блоків-сутностей
+celeritasextra.option.tile_entity_render_distance.tooltip=Обмежує дальність, на якій видно скрині, таблички, маяки та інші особливі блоки (у блоках). 0 — як у звичайній грі. Маяки типово винятки, інші можна додати.
+celeritasextra.option.inactive_fps_limit=FPS у фоні
+celeritasextra.option.inactive_fps_limit.tooltip=Обмежує FPS, коли вікно гри неактивне. 0 — без обмеження. Гра й мережа працюють далі, щонайменше 20 разів на секунду.
+celeritasextra.option.minimized_fps_limit=FPS у згорнутому вікні
+celeritasextra.option.minimized_fps_limit.tooltip=Обмежує FPS, коли вікно згорнуте. 0 — як для неактивного вікна.
+celeritasextra.option.dimension_fog_override=Свій туман: %s
+celeritasextra.option.dimension_fog_override.tooltip=Окремі налаштування атмосферного туману для цього виміру. Вимкнено — загальні налаштування. Туман від сліпоти, у воді й лаві не змінюється.
+celeritasextra.option.particle_spawn_percentage.tooltip=Яка частка частинок «%s» з'являється. 0%% — жодної, 100%% — усі.
+
+rso.search_bar_empty=Пошук налаштувань...
+celeritasextra.search.results=Знайдено: %s
+celeritasextra.search.no_results=Нічого не знайдено
+sodium-extra.units.blocks=%s бл.
+sodium-extra.units.ticks=%s такт.
+options.dimensions.minecraft.overworld=Верхній світ
+options.dimensions.minecraft.the_nether=Незер
+options.dimensions.minecraft.the_end=Енд
+
+# Сторінки за призначенням
+celeritasextra.option.page.sky_weather=Небо, погода й кольори
+celeritasextra.option.page.clouds=Хмари
+celeritasextra.option.page.fog=Туман
+celeritasextra.option.page.dimension_fog=Туман вимірів
+celeritasextra.option.page.entities=Істоти
+celeritasextra.option.page.block_rendering=Рендеринг блоків
+celeritasextra.option.page.overlay=Інтерфейс і показники
+celeritasextra.option.menu_fps_limit=FPS у меню
+celeritasextra.option.menu_fps_limit.default=Типово (30 FPS)
+celeritasextra.option.menu_fps_limit.tooltip=Обмежує FPS у меню поза світом: на головному екрані, у виборі світу тощо. 0 — звичайні 30 FPS. Обмеження для фону теж діють. Гра й мережа працюють щонайменше 20 разів на секунду.
+
+
+# Екран налаштувань Forge (Nothirium)
+celeritasextra.gui.extra_settings=Додатково…
+celeritasextra.gui.render_settings=Рендеринг
+celeritasextra.gui.misc_settings=Різне й показники
+celeritasextra.gui.window_settings=Вікно й синхронізація
+celeritasextra.gui.particle_classes=Види частинок
+celeritasextra.gui.fog_override=Власний туман замість загального
+
+celeritasextra.gui.add_entry=Додати
+celeritasextra.gui.entity_exemptions=Винятки дальності істот
+celeritasextra.gui.tile_entity_exemptions=Винятки дальності блоків-сутностей
+
+celeritasextra.option.item_vertex_cache=Кеш статичних предметів (експериментально)
+celeritasextra.option.item_vertex_cache.tooltip=Експериментально, типово ввімкнено: незмінні предмети малюються з готових буферів на відеокарті. Інші предмети малюються звичайно. Освітлення Forge і спрощення рамок зберігаються. Не працює з Iris чи іншим кешем предметів. До 256 записів і 4 МіБ даних.
+
+celeritasextra.option_action.undo=Скасувати зміну
+celeritasextra.option_action.reset=Повернути типове
+celeritasextra.search.results_page=Результати пошуку
+celeritasextra.option.item_frame_three_faces=Три грані рамки
+celeritasextra.option.item_frame_three_faces.tooltip=Експериментально: далі заданої відстані блоки в рамках малюються лише трьома видимими гранями, як у MoreCulling. Типово ввімкнено, від 4 блоків. Не діє на рамки, повернуті по діагоналі, і повернуті моделі. Тіні малюються звичайно.
+celeritasextra.option.item_frame_three_face_distance=Відстань для трьох граней
+celeritasextra.option.item_frame_three_face_distance.tooltip=Від якої відстані (у блоках) блоки в рамках малюються лише видимими гранями.
+
+celeritasextra.option.rain_snow_culling=Приховувати дощ і сніг поза кадром
+celeritasextra.option.rain_snow_culling.tooltip=Не малює стовпи дощу й снігу, яких не видно в кадрі. Власна погода модів і тіні малюються звичайно.
+celeritasextra.option.show_memory_extended=Розширена пам'ять
+celeritasextra.option.show_memory_extended.tooltip=Під відсотками показує зайняту й найбільшу пам'ять у МіБ.
+celeritasextra.option.show_local_time=Поточний час
+celeritasextra.option.show_local_time.tooltip=Показує час на твоєму комп'ютері.
+celeritasextra.option.use_12_hour_clock=12-годинний формат
+celeritasextra.option.use_12_hour_clock.tooltip=Показує час у форматі AM/PM замість 24-годинного.
+celeritasextra.option.show_world_day=Вік світу
+celeritasextra.option.show_world_day.tooltip=Показує, скільки днів існує світ (день — 24000 тактів). Зміна часу доби на це не впливає.
+celeritasextra.option.show_session_time=Час гри
+celeritasextra.option.show_session_time.tooltip=Показує, скільки ти граєш у цьому світі зараз. Пауза не рахується, вихід зі світу скидає лічильник.
+celeritasextra.option.show_entity_count=Завантажені істоти
+celeritasextra.option.show_entity_count.tooltip=Показує, скільки істот завантажено у світі.
+celeritasextra.option.show_rendered_entities=Видимі істоти
+celeritasextra.option.show_rendered_entities.tooltip=Показує, скільки різних істот намальовано в кадрі. Повторні проходи Forge рахуються один раз, тіні не рахуються.
+celeritasextra.option.show_biome=Біом
+celeritasextra.option.show_biome.tooltip=Показує поточний біом. Біоми модів показані своїм ідентифікатором.
+celeritasextra.option.hud_color.red=Червоний
+celeritasextra.option.hud_color.red.tooltip=Червона складова кольору цього рядка, від 0 до 255.
+celeritasextra.option.hud_color.green=Зелений
+celeritasextra.option.hud_color.green.tooltip=Зелена складова кольору цього рядка, від 0 до 255.
+celeritasextra.option.hud_color.blue=Синій
+celeritasextra.option.hud_color.blue.tooltip=Синя складова кольору цього рядка, від 0 до 255.
+celeritasextra.gui.hud_colors=Кольори тексту показників
+celeritasextra.overlay.memory_percent=Пам'ять: %s%%
+celeritasextra.overlay.memory_amount=%s МіБ / %s МіБ
+celeritasextra.overlay.world_day=День світу: %s
+celeritasextra.overlay.session_time=%s год %s хв %s с
+celeritasextra.overlay.entity_count=Завантажено істот: %s
+celeritasextra.overlay.rendered_entities=Видно істот: %s
+celeritasextra.option.replace_search_with_rso=Пошук від RSO
+celeritasextra.option.show_undo_button=Кнопка скасування
+celeritasextra.option.show_undo_button.tooltip=Біля змінених налаштувань показує кнопку, що повертає застосоване значення.
+celeritasextra.option.show_reset_button=Кнопка скидання
+celeritasextra.option.show_reset_button.tooltip=Біля налаштувань, що відрізняються від типових, показує кнопку скидання.
+celeritasextra.option.replace_search_with_rso.tooltip=Пошук Reese's Sodium Options: кращі результати зверху, шукає й у підказках. Вимкни, щоб користуватися вбудованим пошуком Celeritas. Діє після «Застосувати».
+
+# Розділи налаштувань
+celeritasextra.page.sky_clouds=Небо й хмари
+celeritasextra.page.weather_fog=Погода й туман
+celeritasextra.page.render_optimization=Рендеринг і оптимізація
+celeritasextra.page.hud=Показники й інформація
+celeritasextra.page.interface=Екран і керування
+celeritasextra.group.fps=FPS
+celeritasextra.group.coordinates=Координати
+celeritasextra.group.memory=Пам'ять
+celeritasextra.group.time=Час
+celeritasextra.group.world=Про світ
+celeritasextra.group.appearance=Вигляд
+celeritasextra.group.debug=Екран F3
+celeritasextra.group.color=Колір: %s
+celeritasextra.hud_line.local_time=Поточний час
+celeritasextra.hud_line.world_day=Вік світу
+celeritasextra.hud_line.session_time=Час гри
+celeritasextra.hud_line.entity_count=Завантажені істоти
+celeritasextra.hud_line.rendered_entities=Видимі істоти
+celeritasextra.hud_line.biome=Біом
+
+celeritasextra.option.use_new_gui=Новий інтерфейс
+celeritasextra.option.use_new_gui.tooltip=Інтерфейс у стилі RSO замість старого інтерфейсу Celeritas. Типово ввімкнено. Діє після «Застосувати». Вибір пошуку від цього не залежить.

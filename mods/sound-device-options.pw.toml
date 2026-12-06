@@ -1,0 +1,19 @@
+filename = 'moresoundconfig-1.0.4.jar'
+name = 'Sound Device Options'
+side = "client"
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.4'
+
+[download]
+hash = '8b88d48b47838414621a82572e4d2d505b373a7c60b2eb861fd24c7a2c37c747f8b9be72d43d9649301791c7b6374fb6ec8ce1e2ddf0d3744786886c8c4aad55'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/HSmTuSaW/versions/VrwB4mqZ/moresoundconfig-1.0.4.jar'
+
+[update.modrinth]
+mod-id = 'HSmTuSaW'
+version = 'VrwB4mqZ'

@@ -1,0 +1,4 @@
+msc.default=Типовий пристрій системи
+msc.output=Вивід звуку: %s
+msc.newdevice=Оберіть новий пристрій виводу
+msc.activedevice=Зараз використовується: %s
