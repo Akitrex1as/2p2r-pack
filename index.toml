@@ -5707,7 +5707,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-ocean-monuments.pw.toml"
-hash = "8fd6dce26533712017644ceadabc0c1db3832c67fad0afa11e0306a2fa8cdf7e"
+hash = "7a8a9ae17d5cec3d73ca078eef7e666b646b95ba58a61d8cf95163337c40131c"
 metafile = true
 
 [[files]]
@@ -5942,7 +5942,7 @@ metafile = true
 
 [[files]]
 file = "mods/mixin-booter.pw.toml"
-hash = "661b616e618ddd72d68efcfd9910d6e93c29cc500d7d3ea2d0f021a93e863f36"
+hash = "0f4fdf56d341cf742ed2449336a2bb04d2977756c6036f0885d5b19e922b7e73"
 metafile = true
 
 [[files]]
@@ -6132,7 +6132,7 @@ metafile = true
 
 [[files]]
 file = "mods/tonis-better-end-cities.pw.toml"
-hash = "77e82afead79e5a6d42b353b3e8ecda539f4844f961121b377e609151b81d933"
+hash = "bd868662891e758a8321d377a8b593dc4d9251a0fa0d1af10c69392bb758d9a1"
 metafile = true
 
 [[files]]
