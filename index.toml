@@ -5707,7 +5707,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-ocean-monuments.pw.toml"
-hash = "59ace03de1afd85ce95476bf6e797eff065f78df470ea71d93119652243ffd42"
+hash = "8fd6dce26533712017644ceadabc0c1db3832c67fad0afa11e0306a2fa8cdf7e"
 metafile = true
 
 [[files]]
@@ -6007,7 +6007,7 @@ metafile = true
 
 [[files]]
 file = "mods/pulsar-lighting-engine.pw.toml"
-hash = "e811680a6afd99ef5fd71f8a7b183fcf4deb9a82848380b50bfd77f19da97a95"
+hash = "e429cb8021204df5f357e914dfe40e86433fe7c1b4b24ff96fa65f64e99d056b"
 metafile = true
 
 [[files]]
@@ -6132,7 +6132,7 @@ metafile = true
 
 [[files]]
 file = "mods/tonis-better-end-cities.pw.toml"
-hash = "30a6b75b621700ea443afbd361a3dd2013c3c5af04528e5c36ca643266a4fe07"
+hash = "77e82afead79e5a6d42b353b3e8ecda539f4844f961121b377e609151b81d933"
 metafile = true
 
 [[files]]
