@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "528ecd316b0b94a6e67489d81678e12ad77c19cd9165f7959ad7dd62abb5be26"
+hash = "1dfecb85c45b12f1ebaf82a3364c7ab4a8fdd7bf11a3ad691a0f97eb1f42ead8"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
@@ -7675,7 +7675,7 @@ hash = "c20ae3de039e91965da7b2d7838b0c18ed087c307ef57d5c79c397e63854ceb5"
 
 [[files]]
 file = "resources/moresoundconfig/lang/uk_ua.lang"
-hash = "2b9b499108d8d405fd38716ecdf9439d56d21c9a56fa125f733d697c55a9fd1b"
+hash = "544501bf83ebc7585e95e3a1dc838ac6168cb028493a524df37d7257d1c96591"
 
 [[files]]
 file = "mods/sound-device-options.pw.toml"
