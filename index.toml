@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "5688cafcea90bcabe2bbee17e078ac5faf1978c983e7ad3282702e615420b3a5"
+hash = "1df2ac578b1e695988bf36584b83bcdfc02308e80a8cfb23c74a03d98f6d1eaa"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
@@ -6631,7 +6631,7 @@ hash = "4d42a7fa7ea11293c23a062c8e323ea8465126bf1610a7ffb8f6830453ad2a76"
 
 [[files]]
 file = "resourcepacks/ModlangUwUA.zip"
-hash = "d8aedcb56d6841a85d4f1a56ffca4945051a48b984531e19f33da3c0d25ff057"
+hash = "1d800952305d44ff1ea6f7a32cf1872cc67d8ae0f19d7bfba4cde096724f233d"
 
 [[files]]
 file = "resources/assets/patchouli_books/Insruction/en_us.lang"
