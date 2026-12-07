@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "1dfecb85c45b12f1ebaf82a3364c7ab4a8fdd7bf11a3ad691a0f97eb1f42ead8"
+hash = "5688cafcea90bcabe2bbee17e078ac5faf1978c983e7ad3282702e615420b3a5"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
@@ -7639,7 +7639,7 @@ hash = "8ac88fa67697102b74590285023a42eca2bd7a65ed58f3c2366f21f030430767"
 
 [[files]]
 file = "scripts/loot.zs"
-hash = "356e2f710601e22aae983b0aaab095dd29610b12d1e586bc13f25a2ea5e5af48"
+hash = "d2ee5615bb290ff7ecbd0872efcf69e430d69f4cc0db8da7fdc94e38eef05625"
 
 [[files]]
 file = "scripts/maxstacksize.zs"

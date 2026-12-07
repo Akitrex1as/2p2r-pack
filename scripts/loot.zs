@@ -22,3 +22,8 @@ LootTweaker.getTable("minecraft:gameplay/fishing/treasure").getPool("main").addI
 // "otherside" disc: rare in dungeons and stronghold corridors, like 1.18.
 LootTweaker.getTable("minecraft:chests/simple_dungeon").getPool("main").addItemEntry(<futuremc:record_otherside>, 2, "p2r_record_otherside");
 LootTweaker.getTable("minecraft:chests/stronghold_corridor").getPool("main").addItemEntry(<futuremc:record_otherside>, 1, "p2r_record_otherside");
+// Orientation module schematic (2P2Rcompat): only End cities have it, as rare as a diamond (weight 5 of ~90, 2-6 rolls: about one chest in five).
+// It unlocks a NASA Workbench page that assembles the module; the module has no crafting-table recipe, so JEI gets a note.
+LootTweaker.getTable("minecraft:chests/end_city_treasure").getPool("main").addItemEntry(<2p2rcompat:schematic_orientation>, 5, "p2r_schematic_orientation");
+mods.jei.JEI.addDescription(<2p2rcompat:orientation_module>, "p2rcompat.jei.orientation_module");
+mods.jei.JEI.addDescription(<2p2rcompat:schematic_orientation>, "p2rcompat.jei.schematic_orientation");
