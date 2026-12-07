@@ -58,7 +58,7 @@
 			"images": [
 				"testbook:images/blank_suit_hud.png"
 			],
-			"title": "Шкали костюма",
+			"title": "Шкали скафандра",
 			"border": true,
 			"text": "Кисень, радіація, тиск і температура на екрані."
 		},

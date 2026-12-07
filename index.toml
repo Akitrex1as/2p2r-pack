@@ -6547,7 +6547,7 @@ hash = "e18eb5faabe9e3163eead9c0f7d0f6b06d3e18443047e5dce0393e2282f8e3b0"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/survival/hazards.json"
-hash = "09344655fd5d57fb50b7b27946b8f9c34c527dce88527089c2c3c8c97aa4ec2b"
+hash = "7202d6d7ee7384c48ca6f75fa79d5d3c16d343b8db6704eb4e33884209c62a43"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/survival/oxygen.json"
@@ -6631,7 +6631,7 @@ hash = "4d42a7fa7ea11293c23a062c8e323ea8465126bf1610a7ffb8f6830453ad2a76"
 
 [[files]]
 file = "resourcepacks/ModlangUwUA.zip"
-hash = "d40f7edcbb9f4c29081a9d7206f46996f5e63e5119dc3de5c244916d0d49b4f9"
+hash = "d8aedcb56d6841a85d4f1a56ffca4945051a48b984531e19f33da3c0d25ff057"
 
 [[files]]
 file = "resources/assets/patchouli_books/Insruction/en_us.lang"
