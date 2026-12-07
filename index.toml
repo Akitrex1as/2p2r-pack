@@ -6555,7 +6555,7 @@ hash = "9fe58c09f23f04d0efa0c4f6369787e51ea179ba73bd9ebbdb2a2e7f4212aac9"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/survival/space_suit.json"
-hash = "624fb27542ea4ffe3ec505a5f60df46cb0c71bfe9263071487a44dbfee80ce1c"
+hash = "00fcf10f65e93bbc2cbe8b434acf9f89e34ee1d40806824434778b6b3959d008"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/tech/astro_miner.json"
@@ -6630,6 +6630,10 @@ file = "patchouli_books/Insruction/uk_ua/entries/vainlla+/client.json"
 hash = "4d42a7fa7ea11293c23a062c8e323ea8465126bf1610a7ffb8f6830453ad2a76"
 
 [[files]]
+file = "resourcepacks/ModlangUwUA.zip"
+hash = "d40f7edcbb9f4c29081a9d7206f46996f5e63e5119dc3de5c244916d0d49b4f9"
+
+[[files]]
 file = "resources/assets/patchouli_books/Insruction/en_us.lang"
 hash = "9a9a6ff8d53b00801f07ae09c54f87a077df415787631c228c5115a2c107edd3"
 
@@ -6647,7 +6651,7 @@ hash = "db1eb8cf1ccfa4c5c02329ae1bf2ac1aaa8a93352fe39f6e968a58025fd6d54c"
 
 [[files]]
 file = "resources/contenttweaker/lang/uk_ua.lang"
-hash = "8a78bd3b13dd92eed742e58364ac0c79bfce562283a06fc67db45a4370d179a7"
+hash = "648664e47e53327bf2c910e2621227008d36455860763b9b4f41ea840abd6b44"
 
 [[files]]
 file = "resources/contenttweaker/models/item/icon_jupiter.json"
@@ -7611,7 +7615,7 @@ hash = "201f0d743820e76a21a8e025601d68ba92919b703a90ac723be11fe8c3db8116"
 
 [[files]]
 file = "resources/triumph/lang/uk_ua.lang"
-hash = "4f638f06acdb58fd3f30f04bea5354f410eabf5879a807e2a2eef11a6f0f056e"
+hash = "c757d2c6381cfb424df8966de6162e51da76f3c33307659fd27366029c51414b"
 
 [[files]]
 file = "scripts/blackstone.zs"
