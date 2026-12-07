@@ -4794,7 +4794,7 @@ hash = "8d8f96b895ae7596bf1299235464256dffaed9f6793f568e428824ee8e4b3bf5"
 
 [[files]]
 file = "config/snowrealmagic.cfg"
-hash = "102424dfbaed1c91ba970de2c3c220827caa03341a545eb8c06e1849e4034696"
+hash = "6ff5a0c59a1ac775b1416e1434291aa79248ea7fce7fa2f8cf36be93aabd3bad"
 
 [[files]]
 file = "config/soundfilters.cfg"
@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "a4faedf0beaad3c2a3f5fd82c96c95c35332b3b9614f3d008de012ab1cff6e73"
+hash = "40cd13575b1917a616f9625fd74570afc34006237421844239ca967373be3fbb"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
@@ -6631,7 +6631,7 @@ hash = "4d42a7fa7ea11293c23a062c8e323ea8465126bf1610a7ffb8f6830453ad2a76"
 
 [[files]]
 file = "resourcepacks/ModlangUwUA.zip"
-hash = "1d800952305d44ff1ea6f7a32cf1872cc67d8ae0f19d7bfba4cde096724f233d"
+hash = "a83ad1989aa79696b50125afb45d5b0091546ad3c986b7d9065b3b2a5e0f1bbe"
 
 [[files]]
 file = "resources/assets/patchouli_books/Insruction/en_us.lang"
