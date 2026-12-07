@@ -4058,7 +4058,7 @@ hash = "d76778c4ec5651549a4042c5ce9ddca1838c3fc456990954551ff526b09eee55"
 
 [[files]]
 file = "config/antiqueatlas/markers.json"
-hash = "8e9fa1ae6893746e5aefa274f1a0b1e31a11e00160f1477bffe089065267b854"
+hash = "5a2ada4340bc34c4a9aa8dc41bc672f522519c9aff9a243b01fc16013c2328be"
 
 [[files]]
 file = "config/antiqueatlas/texture_sets.json"
@@ -4074,7 +4074,7 @@ hash = "40682212bf67a37af0420cdc37e3773db2d7f5c2b5dca520b693ebf3e5e1177a"
 
 [[files]]
 file = "config/antiqueatlasautomarker.cfg"
-hash = "455d3e0bc879716dcd54a64a1c6c2faa4bc318a8d0663d8096856550c2e0eb4e"
+hash = "3824578fabd0d0d1d7ce843724d7f18932e65cb2ecae095599288b2ccbe261be"
 
 [[files]]
 file = "config/aqua_creepers.cfg"
@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "a68340265dcbb9d37e2aaf81298a328258dadfb53b636d0c9f2218c56bea4ad9"
+hash = "3fdc99646fcce8e7aec8563f934ccac9fdb4d7b63f5541751f891300bd581d19"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"

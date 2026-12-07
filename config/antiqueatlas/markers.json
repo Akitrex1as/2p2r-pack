@@ -19,6 +19,96 @@
       "centerX": "[Default: 0.5] The point in the image that should be at the location of the marker (0-1)",
       "centerY": "[Default: 0.5] The point in the image that should be at the location of the marker (0-1)"
     },
+    "2p2rcompat:alien_village": {
+      "textures": [
+        "2p2rcompat:textures/markers/alien_village.png"
+      ]
+    },
+    "2p2rcompat:base": {
+      "textures": [
+        "2p2rcompat:textures/markers/base.png"
+      ]
+    },
+    "2p2rcompat:boss": {
+      "textures": [
+        "2p2rcompat:textures/markers/boss.png"
+      ]
+    },
+    "2p2rcompat:bunker": {
+      "textures": [
+        "2p2rcompat:textures/markers/bunker.png"
+      ]
+    },
+    "2p2rcompat:energy": {
+      "textures": [
+        "2p2rcompat:textures/markers/energy.png"
+      ]
+    },
+    "2p2rcompat:flag": {
+      "textures": [
+        "2p2rcompat:textures/markers/flag.png"
+      ]
+    },
+    "2p2rcompat:gear": {
+      "textures": [
+        "2p2rcompat:textures/markers/gear.png"
+      ]
+    },
+    "2p2rcompat:meteor": {
+      "textures": [
+        "2p2rcompat:textures/markers/meteor.png"
+      ]
+    },
+    "2p2rcompat:oil": {
+      "textures": [
+        "2p2rcompat:textures/markers/oil.png"
+      ]
+    },
+    "2p2rcompat:oxygen": {
+      "textures": [
+        "2p2rcompat:textures/markers/oxygen.png"
+      ]
+    },
+    "2p2rcompat:probe": {
+      "textures": [
+        "2p2rcompat:textures/markers/probe.png"
+      ]
+    },
+    "2p2rcompat:radiation": {
+      "textures": [
+        "2p2rcompat:textures/markers/radiation.png"
+      ]
+    },
+    "2p2rcompat:rocket": {
+      "textures": [
+        "2p2rcompat:textures/markers/rocket.png"
+      ]
+    },
+    "2p2rcompat:ruin": {
+      "textures": [
+        "2p2rcompat:textures/markers/ruin.png"
+      ]
+    },
+    "2p2rcompat:satellite": {
+      "textures": [
+        "2p2rcompat:textures/markers/satellite.png"
+      ]
+    },
+    "2p2rcompat:station": {
+      "textures": [
+        "2p2rcompat:textures/markers/station.png"
+      ]
+    },
+    "2p2rcompat:teleport": {
+      "textures": [
+        "2p2rcompat:textures/markers/teleport.png"
+      ]
+    },
+    "2p2rcompat:wreck": {
+      "textures": [
+        "2p2rcompat:textures/markers/wreck.png"
+      ]
+    },
     "antiqueatlas:anvil": {},
     "antiqueatlas:bed": {},
     "antiqueatlas:book": {},
