@@ -27,3 +27,7 @@ LootTweaker.getTable("minecraft:chests/stronghold_corridor").getPool("main").add
 LootTweaker.getTable("minecraft:chests/end_city_treasure").getPool("main").addItemEntry(<2p2rcompat:schematic_orientation>, 5, "p2r_schematic_orientation");
 mods.jei.JEI.addDescription(<2p2rcompat:orientation_module>, "p2rcompat.jei.orientation_module");
 mods.jei.JEI.addDescription(<2p2rcompat:schematic_orientation>, "p2rcompat.jei.schematic_orientation");
+// Combat missile schematic (2P2Rcompat): Moon dungeon chests (weight 4 of ~130, 5-8 rolls: about one chest in five).
+LootTweaker.getTable("galacticraftcore:dungeon_tier_1").getPool("dungeon_tier_1").addItemEntry(<2p2rcompat:schematic_missile>, 4, "p2r_schematic_missile");
+mods.jei.JEI.addDescription(<2p2rcompat:missile:*>, "p2rcompat.jei.missile");
+mods.jei.JEI.addDescription(<2p2rcompat:schematic_missile>, "p2rcompat.jei.schematic_missile");
