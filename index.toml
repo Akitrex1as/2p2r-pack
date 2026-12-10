@@ -4810,7 +4810,7 @@ hash = "848e63ca40e8ebb3566c50b0d105bedd4deef7fd16f8cb60d6edcfa8eceeeef0"
 
 [[files]]
 file = "config/tips.cfg"
-hash = "310e841fdce3c1415983179c4773eb01ef1bae5e292a25d4381bcc1bbc74fe29"
+hash = "12a93f4fca82cffbccc694aaaa8426f0b9af843fb50ab41bcfb9b8ae92555d7c"
 
 [[files]]
 file = "config/tradestages.cfg"
@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "b84a851542641b73c187d036a4da3ea0f4b3f0fa3fe3a642a9442331d5086c46"
+hash = "47805997c79439dbe22af93eb70afbb7406549ddceed084dcd155074bfd25b06"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
@@ -6211,7 +6211,7 @@ hash = "8c48542e57b1a0c6aa59f0563f741bb99eda1a4dd84598a97626ee60ed6fd6ab"
 
 [[files]]
 file = "patchouli_books/Insruction/en_us/categories/space_tech.json"
-hash = "caa310d2a0670bdf506e98b3891b7561006aa39970f405d2824042c6a0e43275"
+hash = "c3ac1371496c2ecd4abae2ef35e47a758a5ffec68cf0d416495374a300036cd5"
 
 [[files]]
 file = "patchouli_books/Insruction/en_us/categories/using.json"
@@ -6431,7 +6431,7 @@ hash = "ff37c3cebcffe3bbf469fc08613b07822ba756090e3f51a6951054a02f0c228d"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/categories/space_tech.json"
-hash = "7044a66c6beccbae875741e094dd4d3bfddb86e668732679004d3e7b216aab7c"
+hash = "099ced8d44105a5ef6c46670f29e995f60d295380af84d9724ed332dc59b6019"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/categories/using.json"
@@ -6475,7 +6475,7 @@ hash = "43a58466b826aa505a2e2a79331c08f3c40388a2c4dd3f883b9e67bb70b2654d"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/planets/galaxy_space.json"
-hash = "18379c2e9612b68c8cb945d1728a6666828d4e1cbf47b79548b61ec33f6fa131"
+hash = "ada0da19cddcad8427b484edbe9973433c7ad68ec7b64732657d6c99d2a90329"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/planets/haumea.json"
@@ -6547,7 +6547,7 @@ hash = "e18eb5faabe9e3163eead9c0f7d0f6b06d3e18443047e5dce0393e2282f8e3b0"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/survival/hazards.json"
-hash = "7202d6d7ee7384c48ca6f75fa79d5d3c16d343b8db6704eb4e33884209c62a43"
+hash = "df02e0e6289f8f085045501dea4f4d68f8028b20af15f08badcf29f0b3566647"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/survival/oxygen.json"
@@ -6567,11 +6567,11 @@ hash = "e971ef88cc824c9d6d766f1cfd2580ce0075caa6a1f60e4abbe6422b7bff4762"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/tech/high_rockets.json"
-hash = "5114b691b3a59ba7399d7162b9026eecab40e27900c61ac2fa710451357466ab"
+hash = "fa6afd345b161f816d40002dbb876ff4b0b2373d48d23a1b3747fe19b2ae1937"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/tech/space_base.json"
-hash = "f008d102a18c7926d98a4021c5d9639f0b84c37fa354546f623c9a2ba8baa80b"
+hash = "acf507479b95194a574f5867627be9a0a5208dda8f4f603b739bf449b2ec0baf"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/tech/space_station.json"
@@ -6611,7 +6611,7 @@ hash = "ec4fe22a3f209fe646b5192ec2444d9220d1f3781e0d0f4fc563788d29d51b02"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/vainlla+/Msic.json"
-hash = "bc45d89ef44b7432e34e7595ac46ea814e7ad81a0fb227ccd63a48002b8f20d8"
+hash = "e338785309f2f6f3d0194920d87e22adb0b749b6e00d411f07fecffbb0b868f7"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/vainlla+/Tweaks.json"
@@ -6623,11 +6623,11 @@ hash = "cb8ca8eb787cf390effbc0484c5b8294ebfc977e16bea5a12e387263e8bfc400"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/vainlla+/World.json"
-hash = "e5bb92c3296b5679a9b21f07f6979e5447b5fdccc4c77f0874bf73e6b5961356"
+hash = "85cec4c2bd08d51a38a23d8deeb356d11cf5d0d031c63423104bc8382a56f09d"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/vainlla+/client.json"
-hash = "4d42a7fa7ea11293c23a062c8e323ea8465126bf1610a7ffb8f6830453ad2a76"
+hash = "63bc6b4286e7a83e00d3704ec29bf2ef4e11084fa9e0d1f0f2e66237649b0542"
 
 [[files]]
 file = "resourcepacks/ModlangUwUA.zip"
@@ -7639,7 +7639,7 @@ hash = "8ac88fa67697102b74590285023a42eca2bd7a65ed58f3c2366f21f030430767"
 
 [[files]]
 file = "scripts/loot.zs"
-hash = "9872486d72a130b258fb9cebe64590a7be8e8f1d65763e8a4e30182ca340eb3f"
+hash = "bd3d61be85cb047d59731b3033de9b8d27add517a22a926724deb35010781613"
 
 [[files]]
 file = "scripts/maxstacksize.zs"
@@ -7685,3 +7685,23 @@ hash = "544501bf83ebc7585e95e3a1dc838ac6168cb028493a524df37d7257d1c96591"
 file = "mods/sound-device-options.pw.toml"
 hash = "13d25957827bb341188f51c53528390ef1d7e4fcd8e6f99e4a934cb16fcd821d"
 metafile = true
+
+[[files]]
+file = "patchouli_books/Insruction/en_us/entries/space/tech/missiles.json"
+hash = "45b292516813b75d86b824c870b5d193a967203ea2c621a50b774357a6c33e4b"
+
+[[files]]
+file = "patchouli_books/Insruction/uk_ua/entries/space/tech/missiles.json"
+hash = "baa2cc964186e2ce5db781088250eb0cf05773aa0c7c75f252e1135f08c860cd"
+
+[[files]]
+file = "resources/testbook/images/missile_flight.png"
+hash = "580a7a929f701d646021dfc78d87920e8bf4caf6d618af503fafcf18ac648b5a"
+
+[[files]]
+file = "resources/testbook/images/missile_radar.png"
+hash = "6bb446cae6e3eb84ddb8b1f01f12fc77ba0ef8c92875d621fb3aed1195146d47"
+
+[[files]]
+file = "resources/testbook/images/missile_site.png"
+hash = "4c14ea62e433a8b2cc7a7dd82e8596b6c8b590dd345a89d2c6b6d5406a58e032"

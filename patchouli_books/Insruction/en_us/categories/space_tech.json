@@ -1,6 +1,6 @@
 {
 	"name": "Technology",
-	"description": "High tier rockets, stations and bases.",
+	"description": "High tier rockets, stations, bases and combat missiles.",
 	"icon": "galaxyspace:assembly_machine",
 	"parent": "space",
 	"sortnum": 2,

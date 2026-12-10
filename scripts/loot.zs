@@ -27,7 +27,12 @@ LootTweaker.getTable("minecraft:chests/stronghold_corridor").getPool("main").add
 LootTweaker.getTable("minecraft:chests/end_city_treasure").getPool("main").addItemEntry(<2p2rcompat:schematic_orientation>, 5, "p2r_schematic_orientation");
 mods.jei.JEI.addDescription(<2p2rcompat:orientation_module>, "p2rcompat.jei.orientation_module");
 mods.jei.JEI.addDescription(<2p2rcompat:schematic_orientation>, "p2rcompat.jei.schematic_orientation");
-// Combat missile schematic (2P2Rcompat): Moon dungeon chests (weight 4 of ~130, 5-8 rolls: about one chest in five).
-LootTweaker.getTable("galacticraftcore:dungeon_tier_1").getPool("dungeon_tier_1").addItemEntry(<2p2rcompat:schematic_missile>, 4, "p2r_schematic_missile");
+// Combat missile schematic (2P2Rcompat): Moon dungeon chests, weight 1 of ~119 with 5-8 rolls: about one chest in twenty,
+// one dungeon in six or seven (a dungeon has 2-4 chests). Rarer than Galacticraft's own schematics (the boss chest gives
+// one of three, each in a third of dungeons), as the missile changes more.
+LootTweaker.getTable("galacticraftcore:dungeon_tier_1").getPool("dungeon_tier_1").addItemEntry(<2p2rcompat:schematic_missile>, 1, "p2r_schematic_missile");
 mods.jei.JEI.addDescription(<2p2rcompat:missile:*>, "p2rcompat.jei.missile");
 mods.jei.JEI.addDescription(<2p2rcompat:schematic_missile>, "p2rcompat.jei.schematic_missile");
+mods.jei.JEI.addDescription(<galacticraftplanets:laser_turret>, "p2rcompat.jei.missile_defence");
+mods.jei.JEI.addDescription(<galacticraftcore:view_screen>, "p2rcompat.jei.missile_defence");
+mods.jei.JEI.addDescription(<galacticraftcore:dishbase>, "p2rcompat.jei.missile_defence");

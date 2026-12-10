@@ -1,6 +1,6 @@
 {
 	"name": "Техніка",
-	"description": "Ракети високих рівнів, станції та бази.",
+	"description": "Ракети високих рівнів, станції, бази й бойові ракети.",
 	"icon": "galaxyspace:assembly_machine",
 	"parent": "space",
 	"sortnum": 2,

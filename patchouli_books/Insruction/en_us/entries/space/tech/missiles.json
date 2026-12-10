@@ -1,0 +1,88 @@
+{
+	"name": "Combat Missiles and Defence",
+	"icon": "2p2rcompat:schematic_missile",
+	"category": "space_tech",
+	"advancement": "galacticraftcore:galacticraft/moon",
+	"sortnum": 5,
+	"priority": false,
+	"secret": false,
+	"read_by_default": false,
+	"pages": [
+		{
+			"type": "text",
+			"title": "Combat missile",
+			"text": "A combat missile carries a TNT block to any explored spot and explodes there. Its schematic is found only in $(l:space/planets/moon)Moon$() dungeon chests, and rarely. Before launch every player sees in chat where it flies; the laser turret defends against it."
+		},
+		{
+			"type": "spotlight",
+			"item": "2p2rcompat:schematic_missile",
+			"title": "Schematic: combat missile",
+			"text": "The key for the rocket assembler: it sits in the key slot and is not used up. A TNT block in the cargo slot becomes the warhead."
+		},
+		{
+			"type": "spotlight",
+			"item": "2p2rcompat:missile",
+			"title": "Combat missile",
+			"text": "The same parts as a cargo rocket. The weaker of the two platings sets tier 1-3, and the tier decides where it reaches. Any tier flies within its own world."
+		},
+		{
+			"type": "text",
+			"title": "Launch",
+			"text": "Place the missile on a launch pad and fuel it with a fuel loader. Within 24 blocks put a mission control station with power. In its «Launch» tab choose the missile, the body and the coordinates, press «Set target», then «Launch».$(br2)A red line shows what is missing."
+		},
+		{
+			"type": "image",
+			"images": [
+				"testbook:images/missile_site.png"
+			],
+			"title": "Launch site",
+			"border": true,
+			"text": "A 3x3 pad, a fuel loader, the station within 24 blocks."
+		},
+		{
+			"type": "text",
+			"title": "Fuel and energy",
+			"text": "Fuel: 400 mB to climb and 1 mB per 20 blocks to the target (another body: +1000 mB), times the warhead's weight: from x1 for TNT to x3 for NUKE!.$(br2)Station energy per launch: 20 000 to 500 000 gJ. The station holds 500 000 gJ and charges up to 50 gJ a tick."
+		},
+		{
+			"type": "image",
+			"images": [
+				"testbook:images/missile_flight.png"
+			],
+			"title": "Flight",
+			"border": true,
+			"text": "A turret within 90 blocks shoots it below height 256."
+		},
+		{
+			"type": "spotlight",
+			"item": "galacticraftplanets:laser_turret",
+			"title": "Laser turret",
+			"text": "Shoots other players' combat missiles within 90 blocks once they drop below 256. A shot costs 1000 gJ, recharging takes 3 s. It leaves its owner's missiles alone."
+		},
+		{
+			"type": "text",
+			"title": "Radar",
+			"text": "A display screen in map mode with a communications dish within 16 blocks gives a redstone signal while a missile flies to a target within 160 blocks, and marks the target red.$(br2)The signal switches a turret off, so put an inverter between them: a block with a redstone torch on its side."
+		},
+		{
+			"type": "image",
+			"images": [
+				"testbook:images/missile_radar.png"
+			],
+			"title": "Radar and turret",
+			"border": true,
+			"text": "Screen with dish, inverter, turret."
+		},
+		{
+			"type": "text",
+			"title": "Nobody at home",
+			"text": "During an attack the game loads the chunks of turrets, screens and dishes near the target itself, so the defence works with nobody around. Leave the turrets power.$(br2)A missile that gets through breaks the turret too: use two or three, apart."
+		},
+		{
+			"type": "spotlight",
+			"item": "funtnt:tnt_nuke",
+			"title": "NUKE!",
+			"text": "Needs a material from $(l:space/planets/venus)Venus$(). Its missile takes at least 1800 mB of fuel and 500 000 gJ, and leaves radiation for 3 game days."
+		}
+	]
+}
