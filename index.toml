@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "47805997c79439dbe22af93eb70afbb7406549ddceed084dcd155074bfd25b06"
+hash = "1d3d9779ade7c6c0e3672986bddf0e49ef2563ddcc4f929a375bc6f64bd057ee"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
@@ -7696,12 +7696,12 @@ hash = "baa2cc964186e2ce5db781088250eb0cf05773aa0c7c75f252e1135f08c860cd"
 
 [[files]]
 file = "resources/testbook/images/missile_flight.png"
-hash = "580a7a929f701d646021dfc78d87920e8bf4caf6d618af503fafcf18ac648b5a"
+hash = "de442f1b2407b0bab3f1f09b75d5228fd1506e27bbdb11a2aea4998979518616"
 
 [[files]]
 file = "resources/testbook/images/missile_radar.png"
-hash = "6bb446cae6e3eb84ddb8b1f01f12fc77ba0ef8c92875d621fb3aed1195146d47"
+hash = "eadac12fcd15d89570e80f49a2f677836a559d2639e4d996af26ad2745980966"
 
 [[files]]
 file = "resources/testbook/images/missile_site.png"
-hash = "4c14ea62e433a8b2cc7a7dd82e8596b6c8b590dd345a89d2c6b6d5406a58e032"
+hash = "6a47d0810f6967248c1e69e369905b56ecc4150c624b01be9828fb138ef8ae7d"
