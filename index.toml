@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "1d3d9779ade7c6c0e3672986bddf0e49ef2563ddcc4f929a375bc6f64bd057ee"
+hash = "dbaa15294282298f0168cc55d8b21d179fe7eb937c07dde6d6bf000116a540f5"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
@@ -5707,7 +5707,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-ocean-monuments.pw.toml"
-hash = "7a8a9ae17d5cec3d73ca078eef7e666b646b95ba58a61d8cf95163337c40131c"
+hash = "3181d3a953426a268ff48b854ce3b4c455ebbd4aa867617004f2d91cafba6953"
 metafile = true
 
 [[files]]
@@ -5842,7 +5842,7 @@ metafile = true
 
 [[files]]
 file = "mods/fermiummixins.pw.toml"
-hash = "95147b23626fe9a820a636b5ee4b6e3fa324f84b7053e1320114ab308a0adca5"
+hash = "1a448d2cd9d08aaeabacb98d4ec8e7e3a91df6b3f87997ec783d3adc0f721beb"
 metafile = true
 
 [[files]]
@@ -6007,7 +6007,7 @@ metafile = true
 
 [[files]]
 file = "mods/pulsar-lighting-engine.pw.toml"
-hash = "e429cb8021204df5f357e914dfe40e86433fe7c1b4b24ff96fa65f64e99d056b"
+hash = "4ad236ceb6ccd13b3b036f91f92fce5d081444d22faa67aa2d614e34c4343c6d"
 metafile = true
 
 [[files]]
@@ -6132,12 +6132,12 @@ metafile = true
 
 [[files]]
 file = "mods/tonis-better-end-cities.pw.toml"
-hash = "bd868662891e758a8321d377a8b593dc4d9251a0fa0d1af10c69392bb758d9a1"
+hash = "f789ca5a622bc22edcac1ba4da394e91e13046352fbcfffe86910d9087002bca"
 metafile = true
 
 [[files]]
 file = "mods/tonis-structure-lib.pw.toml"
-hash = "b637745539ac3741c8538cf8ca90ce65c47361d1c36965a8b8abce70990167ca"
+hash = "f8417dd08d13635a161d132954a7fa3838c362da3cd536e6691412435606e86a"
 metafile = true
 
 [[files]]

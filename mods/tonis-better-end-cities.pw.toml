@@ -1,19 +1,19 @@
-filename = 'betterendcities-1.10.7-forge-1.12.2.jar'
+filename = 'betterendcities-1.10.16-forge-1.12.2.jar'
 name = 'Better End Cities'
 side = "both"
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.12.2' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'Better End Cities 1.10.7 (Forge 1.12.2)'
+x-prismlauncher-version-number = 'Better End Cities 1.10.16 (Forge 1.12.2)'
 
 [download]
-hash = '2d63eab21157c842d16d62bff6eef7c42ab7bfb4'
+hash = '5db8b67687f2d49b82805074c7a79b5ad9df172f'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 10087520
+file-id = 10275725
 project-id = 1745442
 
 [[x-prismlauncher-dependencies]]

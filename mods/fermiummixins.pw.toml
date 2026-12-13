@@ -1,21 +1,19 @@
-filename = 'FermiumMixins-1.0.15.jar'
+filename = 'FermiumMixins-1.0.16.jar'
 name = 'FermiumMixins'
 side = "both"
+x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.12.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.0.15'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.16'
 
 [download]
-hash = 'd5fd1e016de5a037edc836afbc5abba3a01f0272615b56e908899557f400a77158c3be4c60372bf71fb7977068bbbc15d3f22ae28cacb22c68704ffcd992418e'
+hash = '571adf6ca6380324ad21a291a08e5ae1e35279eb30b5a5a7cbe381fbeb3519944c4d57a60a28a49695cb42a7e138b67e152041338e54755bd80c93a7719c6a02'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/rv2W9b0O/versions/DTSkwk80/FermiumMixins-1.0.15.jar'
+url = 'https://cdn.modrinth.com/data/rv2W9b0O/versions/XR1BRi1N/FermiumMixins-1.0.16.jar'
 
 [update.modrinth]
 mod-id = 'rv2W9b0O'
-version = 'DTSkwk80'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'e00stJKZ'
-type = 'REQUIRED'
+version = 'XR1BRi1N'

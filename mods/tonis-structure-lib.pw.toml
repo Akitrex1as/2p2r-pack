@@ -1,16 +1,18 @@
-filename = 'tonistructures-1.2.0+forge-1.12.2.jar'
+filename = 'tonistructures-1.4.0-forge-1.12.2.jar'
 name = "TONI's Structure Lib"
 side = "both"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.12.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = "TONI's Structure Lib 1.2.0 (Forge 1.12.2)"
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "TONI's Structure Lib 1.4.0 (Forge 1.12.2)"
 
 [download]
-hash = '8a5e84005f3321b6da0eba689448604cbef7c8de'
+hash = '8216c713d1a6e7cec4a0664b68abed759f490305'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
+
 [update.curseforge]
-file-id = 9226527
+file-id = 10283760
 project-id = 1749059
