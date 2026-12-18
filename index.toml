@@ -4478,7 +4478,7 @@ hash = "12fcc19f0ee131a9e8d196828876208767a11e6f6677cb7ef39cb8bd5c003010"
 
 [[files]]
 file = "config/fermiummixins.cfg"
-hash = "619fcc1ab5194269c68d5c800c858f4eed0f5e6a326cb9a9a8e2918920e9b571"
+hash = "9d2d2494bf3f94bb58b4de40e9393da598a2ccceb6292436b2c73e25f3f47b2c"
 
 [[files]]
 file = "config/flare/flare.cfg"
