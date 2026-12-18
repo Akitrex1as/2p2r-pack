@@ -5667,7 +5667,7 @@ metafile = true
 
 [[files]]
 file = "mods/antiqueatlas-automarker.pw.toml"
-hash = "f6d22e52b701ea0e5d73c1f512e159bb18936b2f46b514c5cef772805ac8d192"
+hash = "aacfc3cbd9b45e9e75932034da7bef3090900ca154c8fda0fafd559cc3b7f2e6"
 metafile = true
 
 [[files]]
@@ -7705,3 +7705,11 @@ hash = "eadac12fcd15d89570e80f49a2f677836a559d2639e4d996af26ad2745980966"
 [[files]]
 file = "resources/testbook/images/missile_site.png"
 hash = "6a47d0810f6967248c1e69e369905b56ecc4150c624b01be9828fb138ef8ae7d"
+
+[[files]]
+file = "launcher/patches/net.minecraftforge.json"
+hash = "f3c83366c90ad69b29358053a3398bbaf7d2c06aaa235a6980126ad22338958d"
+
+[[files]]
+file = "launcher/patches/org.lwjgl.json"
+hash = "598ef277033893527022c247c41ffdfe64c85f35eeecd623d9f1229e9b5c2bc8"
