@@ -5942,7 +5942,7 @@ metafile = true
 
 [[files]]
 file = "mods/mixin-booter.pw.toml"
-hash = "0f4fdf56d341cf742ed2449336a2bb04d2977756c6036f0885d5b19e922b7e73"
+hash = "9b0bb9150dbba23ae43898867306310e797e25aa1fb1d566b9494fcd4ba0479d"
 metafile = true
 
 [[files]]
