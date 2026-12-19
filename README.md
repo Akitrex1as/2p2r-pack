@@ -96,6 +96,7 @@ GitHub — це сайт, де зберігаються файли збірки.
 - Знайшов помилку або маєш ідею – [напиши сюди](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose).
 - Хочеш змінити рецепт, текст чи налаштування – почни з [CONTRIBUTING](CONTRIBUTING.md) і [вікі](https://github.com/Akitrex1as/2p2r-pack/wiki).
 - Ракети, джетпак, руїни та інший власний код – у репозиторії мода [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat).
+- Ліцензія – [MIT](LICENSE). На моди й чужі картинки вона не діє, їх перелічено в [CREDITS](CREDITS.md).
 
 ---
 
