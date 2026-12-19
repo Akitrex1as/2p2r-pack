@@ -91,4 +91,12 @@ GitHub — це сайт, де зберігаються файли збірки.
 
 ---
 
+## 🛠️ Хочеш покращити збірку?
+
+- Знайшов помилку або маєш ідею – [напиши сюди](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose).
+- Хочеш змінити рецепт, текст чи налаштування – почни з [CONTRIBUTING](CONTRIBUTING.md) і [вікі](https://github.com/Akitrex1as/2p2r-pack/wiki).
+- Ракети, джетпак, руїни та інший власний код – у репозиторії мода [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat).
+
+---
+
 <sub>Технічна частина: ця сторінка — джерело автооновлення у форматі [packwiz](https://packwiz.infra.link/). Моди з CurseForge і Modrinth тут не зберігаються — лише посилання на них.</sub>
