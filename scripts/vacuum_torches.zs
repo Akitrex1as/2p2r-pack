@@ -79,6 +79,6 @@ events.onPlayerTick(function(event as PlayerTickEvent) {
         // Give native Galacticraft unlit torches
         player.give(<galacticraftcore:unlit_torch> * totalTorches);
 
-        player.sendChat("§cУ вакуумі немає кисню! Смолоскипи згасли.");
+        player.sendChat("§cУ вакуумі немає кисню! Факели згасли.");
     }
 });

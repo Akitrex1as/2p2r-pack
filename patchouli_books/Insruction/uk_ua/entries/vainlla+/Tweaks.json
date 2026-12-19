@@ -52,9 +52,9 @@
 			"images": [
 				"testbook:images/burning-torches.jpg"
 			],
-			"title": "Палаючі смолоскипи",
+			"title": "Палаючі факели",
 			"border": true,
-			"text": "Смолоскипи переплавляють по 2 предмети кожен."
+			"text": "Факели переплавляють по 2 предмети кожен."
 		},
 		{
 			"type": "image",

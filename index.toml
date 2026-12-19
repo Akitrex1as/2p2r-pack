@@ -6539,7 +6539,7 @@ hash = "c5a1c2423703223992f410cb738aff484a32ba3248fc5eb7d399a8acfd70d8fc"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/start/researching.json"
-hash = "ae6cff8c0039df36535b3f12c015e13300079f13cd7bce73650d6c96e5c1d542"
+hash = "e3e9db3e256298fb23c7f6c338a2252481ddf3815cebb90b7b6ef77c336bf3f1"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/space/start/rocket.json"
@@ -6615,7 +6615,7 @@ hash = "e338785309f2f6f3d0194920d87e22adb0b749b6e00d411f07fecffbb0b868f7"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/vainlla+/Tweaks.json"
-hash = "a8eab319756bd8b501c6938481d501d15a8b2e2c11d4b3ce83f5f1ef7141e01d"
+hash = "493f07875354860340f9e79a4b47bb401f77bc5ddaa263d17e772229cfca2c25"
 
 [[files]]
 file = "patchouli_books/Insruction/uk_ua/entries/vainlla+/Vanity.json"
@@ -7671,7 +7671,7 @@ hash = "80c08457971e4a61c766a93f229cc8c5728cdeab9078ae5a5ee674896e3ace1e"
 
 [[files]]
 file = "scripts/vacuum_torches.zs"
-hash = "9c13ca836d485e7e4d820ae5b21c0a31159cdb5df20f06b08e4bec8db60a16a1"
+hash = "5f27556fce5f2ac90a85df1ca3c4b2d490f492cf116b36ed858806f00b087422"
 
 [[files]]
 file = "resources/celeritasextra/lang/uk_ua.lang"
