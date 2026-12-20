@@ -32,7 +32,7 @@ Once the owner approves, the bot sends you the `2P2R.zip` archive, a link to Pri
 
 > ⚠️ **Don't add OptiFine.** It is incompatible with the pack's renderer (Nothirium + Pulsar): the game crashes with *Failed compiling chunk*, and player skins turn black. Coloured lighting is already built in.
 >
-> **Shaders** don't work in the normal pack yet. They are being tested with a different renderer, see [Shaders](https://github.com/Akitrex1as/2p2r-pack/wiki/Shaders).
+> **Shaders:** switch to the shaders edition of the pack, see [Shaders](https://github.com/Akitrex1as/2p2r-pack/wiki/Shaders). It needs a graphics card with OpenGL 3.3.
 
 ---
 

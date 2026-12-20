@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index-shaders.toml"
 hash-format = "sha256"
-hash = "9abce4b05a7cb09486799eacd7c8b53ffdbd714b234556e7a08a072c6bb237d0"
+hash = "402481922358fb50eef19a9a7b7d42eaddc73ee43a0aa74f9715356548ca3003"
 
 [versions]
 minecraft = "1.12.2"

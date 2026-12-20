@@ -4,6 +4,19 @@ Newest first. The pack updates itself when the game starts. You need a new archi
 
 ---
 
+## 21.12.2026: shaders edition
+
+The pack now comes in two editions with the same content. The **standard** edition keeps the Nothirium renderer and is what you already have. The **shaders** edition uses the Demonica renderer and brings the Complementary Reimagined shader pack: black skies in space, volumetric clouds that differ on each planet, dust storms on Mars, glowing ores. It needs a graphics card with OpenGL 3.3. How to switch: [Shaders](https://github.com/Akitrex1as/2p2r-pack/wiki/Shaders).
+
+In the shaders edition **P** turns shaders on and off, **Shift+P** opens the list of shader packs. These keys no longer clash with Hwyla, the goggles and JEI.
+
+| Mod | Version |
+|---|---|
+| 2P2Rcompat | new build |
+| Demonica | 0.9.1, shaders edition only |
+
+---
+
 ## 20.12.2026: less smoke from burning oil
 
 Lava touching oil or liquid methane now gives about a quarter of the smoke it gave before, so the game no longer stutters there.
