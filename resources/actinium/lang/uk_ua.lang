@@ -1,0 +1,17 @@
+# Demonica 0.9.1 — український переклад для 2P2R. Вкладка налагодження прихована, її не перекладено
+options.actinium.shaderPackSelection=Шейдерпаки
+celeritas.options.fast_block_renderer.name=Швидке малювання блоків
+celeritas.options.fast_block_renderer.tooltip=Вмикає швидший спосіб малювання блоків із новіших версій Celeritas. FPS вищий, але вигляд може трохи відрізнятися.
+sodium.options.pages.debug=Налагодження
+sodium.options.streaming_upload_strategy.name=Спосіб передавання даних
+sodium.options.streaming_upload_strategy.tooltip=Як гра передає відеокарті дані для малювання. Map Buffer Range зазвичай найшвидший, Buffer Data найнадійніший.
+sodium.options.streaming_upload_strategy.buffer_data=Buffer Data
+sodium.options.streaming_upload_strategy.buffer_sub_data=Buffer Sub Data
+sodium.options.streaming_upload_strategy.map_buffer_range=Map Buffer Range
+sodium.options.opengl_profile.name=Профіль OpenGL
+sodium.options.opengl_profile.tooltip=З яким контекстом OpenGL запускається гра. «Авто» бере сумісний контекст на Windows і Linux, а на macOS основний. «Основний» вимагає OpenGL 3.3 або новіший. Потрібен перезапуск гри.
+sodium.options.opengl_profile.auto=Авто
+sodium.options.opengl_profile.compatibility=Сумісний
+sodium.options.opengl_profile.core=Основний
+sodium.options.allow_direct_memory_access.name=Прямий доступ до пам'яті
+sodium.options.allow_direct_memory_access.tooltip=Прискорює малювання чанків та істот і розвантажує процесор, але ускладнює пошук причин деяких збоїв. Вимикай, лише якщо тебе про це попросили.

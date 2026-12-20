@@ -1,0 +1,12 @@
+name = "2P2R Shaders"
+author = "Akitrime"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index-shaders.toml"
+hash-format = "sha256"
+hash = "9abce4b05a7cb09486799eacd7c8b53ffdbd714b234556e7a08a072c6bb237d0"
+
+[versions]
+minecraft = "1.12.2"

@@ -1,0 +1,8 @@
+filename = "Demonica-0.9.1.jar"
+name = "Demonica"
+side = "client"
+
+[download]
+url = "https://github.com/ndellagrotte/Demonica/releases/download/v0.9.1/Demonica-0.9.1.jar"
+hash-format = "sha256"
+hash = "3855237cf837ae395a43a546bd24d1e6d7d4328666ab4b73cf7347530e93bd26"
