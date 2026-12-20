@@ -5658,7 +5658,7 @@ hash = "64b6f1921d2c7e2d0f5b76a383aa0e05107b1b1c9d0459a3f307bacc55557e55"
 
 [[files]]
 file = "mods/2P2Rcompat-1.0.0.jar"
-hash = "3e64ac30e21aaf3ab7d15e18e75e92c995d321a3653cbf10c205e8de60c04b53"
+hash = "cecbb130287405f273be8f3e61386210eaa3c9c9135bf774f6043bfa302ec991"
 
 [[files]]
 file = "mods/antique-atlas.pw.toml"
