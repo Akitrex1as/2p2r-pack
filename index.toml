@@ -3170,7 +3170,7 @@ hash = "05a875b6b6d5d924ad5e2b4ae2ae6a1167b9be773adb1d47b7d2ea31419e4820"
 
 [[files]]
 file = "config/adpother/Fuels/galacticraftcore$crude_oil_still.cfg"
-hash = "7c7b8373eaf264d26cb7091571c4998925c4fc6c5bc51e33f4343e31d8f78d32"
+hash = "3a6962f61fb654cea7de11fef6a82fbc997a22a65b73e1fffd13914a6870cb51"
 
 [[files]]
 file = "config/adpother/Fuels/galacticraftcore$fuel.cfg"
@@ -3182,7 +3182,7 @@ hash = "49e0aed06d82a9c8bbb31399d8a27e42423abf83baf9edb73a6af534ca7d2ced"
 
 [[files]]
 file = "config/adpother/Fuels/galaxyspace$block_liquidethanemethane.cfg"
-hash = "38c679e1d4988e107f32b0ac28f1f1c02f3b96e2fcd4dd72aa3f692d9be836c2"
+hash = "cfd32ad8b29ddd59851f65da9ec6bdb5dce5d7c17b1b7487a1ce71af745e52ee"
 
 [[files]]
 file = "config/adpother/Fuels/galaxyspace$null.cfg"
