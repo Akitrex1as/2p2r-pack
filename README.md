@@ -1,103 +1,107 @@
-# 🌍 2P2R — від Землі до зірок
+# 🌍 2P2R: from Earth to the stars
 
-Збірка Minecraft **1.12.2** на **Cleanroom**: Galacticraft, GalaxySpace, жорстке виживання, етапи прогресу й польоти до інших зірок.
-Сервер: **`46.172.141.160`** (працює цілодобово). Карта світу: https://akitrex1as.github.io/2p2r-map/
+A Minecraft **1.12.2** modpack on **Cleanroom**: Galacticraft, GalaxySpace, tough survival, progression stages and flights to other stars.
+Server: **`46.172.141.160`** (up around the clock). World map: https://akitrex1as.github.io/2p2r-map/
 
----
-
-## 👋 Ти вперше на GitHub? Прочитай це
-
-GitHub — це сайт, де зберігаються файли збірки. **Тобі тут нічого не треба натискати, крім посилання на завантаження нижче.**
-Зелена кнопка «Code», папки й файли зверху — це службові файли для автооновлення, їх **не потрібно** завантажувати.
+The game and its [encyclopedia](https://akitrex1as.github.io/2p2r-wiki/) are in Ukrainian.
 
 ---
 
-## ⬇️ Завантаження
+## 👋 New to GitHub? Read this
 
-**Напиши боту <https://t.me/ddwpfjjipej2bot> команду `/join` і свій нік у Minecraft.**
-Щойно власник підтвердить, бот сам надішле архів `2P2R.zip`, посилання на Prism Launcher та інструкцію, а твій нік уже буде в списку сервера.
-
-> ⚠️ **Не розпаковуй архів!** Його імпортують у лаунчер цілим, як є.
+GitHub is where the pack's files are kept. **You don't need to click anything here except the download link below.**
+The green "Code" button and the files above it are there for automatic updates, so **don't** download them.
 
 ---
 
-## 🧰 Що потрібно
+## ⬇️ Download
 
-- Windows 10/11, **64-бітна**
-- Оперативна пам'ять: грі виділяється **до 4 ГБ**, а насправді вона використовує **близько 2 ГБ**
-- **Prism Launcher** — <https://prismlauncher.org/download/>
-  Java ставити окремо **не треба**: лаунчер сам завантажить потрібну (Java 25).
+**Send the bot <https://t.me/ddwpfjjipej2bot> the command `/join` and your Minecraft name.**
+Once the owner approves, the bot sends you the `2P2R.zip` archive, a link to Prism Launcher and instructions. Your name is then already on the server's whitelist.
 
-> ⚠️ **Не додавай OptiFine і шейдери.** Збірка використовує власний рушій рендеру (Nothirium + Pulsar), з яким OptiFine несумісний: гра вилітає з помилкою *Failed compiling chunk*, а скіни гравців стають чорними. Кольорове освітлення в збірці вже є.
+> ⚠️ **Don't unpack the archive!** The launcher imports it whole.
 
 ---
 
-## 📦 Встановлення (один раз)
+## 🧰 What you need
 
-1. Відкрий Prism Launcher і увійди в акаунт (кнопка **«Облікові записи»** вгорі праворуч).
-2. Натисни **«Додати екземпляр»** → ліворуч **«Імпорт»**.
-3. Натисни **«Огляд»**, вибери завантажений файл **`2P2R.zip`** → **OK**.
-4. У списку з'явиться **2P2R** з іконкою Землі. Вибери його й натисни **«Запустити»**.
-5. Перед грою з'явиться невелике вікно перевірки оновлень — дочекайся, поки воно зникне.
-   Перший запуск довший: збірка докачує моди (~150 МБ).
+- Windows 10/11, **64-bit**
+- Memory: the game is given **up to 4 GB** and really uses **about 2 GB**
+- **Prism Launcher**: <https://prismlauncher.org/download/>
+  You **don't** need to install Java: the launcher downloads the right one (Java 25).
 
-> Якщо лаунчер спитає про Java — погоджуйся на завантаження.
-> Якщо з'явиться вікно **«Updating MultiMC versions»** — натисни **«Continue anyways»** (ніколи не «Update»).
-
----
-
-## 🎮 Як зайти на сервер
-
-1. Нік має **точно** збігатися з тим, що ти написав боту в `/join` (великі й малі літери теж). Інакше сервер не пустить: «You are not white-listed». Змінив нік — зроби `/join` ще раз.
-2. У грі: **«Мультиплеєр»** → сервер **«2P2R»** вже є в списку → **«Приєднатися»**.
-   Якщо його немає: **«Додати сервер»** → адреса `46.172.141.160`.
+> ⚠️ **Don't add OptiFine.** It is incompatible with the pack's renderer (Nothirium + Pulsar): the game crashes with *Failed compiling chunk*, and player skins turn black. Coloured lighting is already built in.
+>
+> **Shaders** don't work in the normal pack yet. They are being tested with a different renderer, see [Shaders](https://github.com/Akitrex1as/2p2r-pack/wiki/Shaders).
 
 ---
 
-## 🔔 Сповіщення в Telegram
+## 📦 Installation (once)
 
-Підпишись на бота сервера: **<https://t.me/ddwpfjjipej2bot>** → натисни **«Почати»**.
-Він напише тобі, коли сервер запуститься, і попередить перед вимкненням.
-Команда **`/status`** покаже, чи працює сервер зараз і хто грає.
+1. Open Prism Launcher and sign in (**Accounts**, top right).
+2. Click **Add Instance**, then **Import** on the left.
+3. Click **Browse**, pick the downloaded **`2P2R.zip`**, then **OK**.
+4. **2P2R** appears in the list with an Earth icon. Select it and click **Launch**.
+5. A small update window opens before the game. Wait until it closes.
+   The first launch takes longer: the pack downloads its mods (about 150 MB).
 
----
-
-## 🔄 Оновлення
-
-Нічого робити не потрібно. **Збірка оновлюється сама** при кожному запуску гри — тому й з'являється вікно перевірки перед стартом.
-Перевстановлювати архів треба лише тоді, коли про це скаже власник сервера.
-Що змінилося в останніх оновленнях: [CHANGELOG.md](CHANGELOG.md).
+> If the launcher asks about Java, agree to the download.
+> If you see **"Updating MultiMC versions"**, click **Continue anyways** (never "Update").
 
 ---
 
-## 👕 Скін
+## 🎮 Joining the server
 
-У грі напиши в чат **`/skin`**, перетягни у вікно PNG-файл свого скіна (64×64) і натисни **«Застосувати скін»**. Його побачать усі гравці.
-Повернути стандартний — кнопка **«Стандартний скін»**.
+1. Your name must match **exactly** what you sent the bot in `/join`, capital letters included. Otherwise the server says "You are not white-listed". Changed your name? Send `/join` again.
+2. In the game open **Multiplayer**. The **2P2R** server is already listed: click **Join Server**.
+   If it isn't there: **Add Server**, address `46.172.141.160`.
 
 ---
 
-## ❓ Якщо щось не так
+## 🔔 Telegram notifications
 
-| Що бачиш | Що робити |
+Open the server's bot, **<https://t.me/ddwpfjjipej2bot>**, and press **Start**.
+It tells you when the server starts and warns you before it stops.
+**`/status`** shows whether the server is up and who is playing.
+
+---
+
+## 🔄 Updates
+
+Nothing to do. **The pack updates itself** every time you launch the game, which is why the update window appears.
+Reinstall the archive only when the server owner says so.
+Recent changes: [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+## 👕 Skin
+
+Type **`/skin`** in the chat, drag your skin's PNG file (64×64) into the window and apply it. Every player will see it.
+The same window has a button that brings the default skin back.
+
+---
+
+## ❓ If something goes wrong
+
+| What you see | What to do |
 |---|---|
-| **You are not white-listed** | Нік у лаунчері не збігається з тим, що ти написав боту. Зроби в боті `/join` ще раз із точним ніком. |
-| **DEMO MODE / FML will not run in demo mode** | Акаунт, яким ти увійшов, не має купленого Minecraft Java Edition. |
-| **«Мало вільної пам'яті»** | Закрий браузер та інші програми. У налаштуваннях екземпляра → «Пам'ять» можна вимкнути це попередження. |
-| **«Updating MultiMC versions»** | Натисни **«Continue anyways»**. |
-| **Сервер не відповідає** | Сервер працює цілодобово, тож, найпевніше, зникло світло або йдуть технічні роботи. Бот у Telegram напише, коли сервер запуститься; перевірити зараз можна командою `/status`. |
-| **Чорні скіни або виліт «Failed compiling chunk»** | У тебе встановлено OptiFine. Видали його з теки `minecraft/mods` (Prism → правою кнопкою на 2P2R → **«Тека»**). |
-| Гра вилетіла | Prism → правою кнопкою на 2P2R → **«Тека»** → `minecraft/crash-reports` — надішли останній файл власнику. |
+| **You are not white-listed** | Your name in the launcher differs from the one you sent the bot. Send `/join` again with the exact name. |
+| **DEMO MODE / FML will not run in demo mode** | The account you signed in with does not own Minecraft Java Edition. |
+| **Low free memory warning** | Close the browser and other programs. The warning can be turned off in the instance settings, under Memory. |
+| **"Updating MultiMC versions"** | Click **Continue anyways**. |
+| **The server doesn't respond** | It runs around the clock, so most likely there is a power cut or maintenance. The Telegram bot will tell you when it starts; check now with `/status`. |
+| **Black skins or a "Failed compiling chunk" crash** | OptiFine is installed. Delete it from `minecraft/mods` (Prism, right-click 2P2R, **Folder**). |
+| The game crashed | Prism, right-click 2P2R, **Folder**, then `minecraft/crash-reports`: send the newest file to the owner. |
 
 ---
 
-## 🛠️ Хочеш покращити збірку?
+## 🛠️ Want to improve the pack?
 
-- Знайшов помилку або маєш ідею – [напиши сюди](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose).
-- Хочеш змінити рецепт, текст чи налаштування – почни з [CONTRIBUTING](CONTRIBUTING.md) і [вікі](https://github.com/Akitrex1as/2p2r-pack/wiki).
-- Ракети, джетпак, руїни та інший власний код – у репозиторії мода [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat).
-- Ліцензія – [MIT](LICENSE). На моди й чужі картинки вона не діє, їх перелічено в [CREDITS](CREDITS.md).
+- Found a bug or have an idea? [Write here](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose).
+- Want to change a recipe, a text or a setting? Start with [CONTRIBUTING](CONTRIBUTING.md) and the [wiki](https://github.com/Akitrex1as/2p2r-pack/wiki).
+- Missiles, the jetpack, ruins and the rest of our own code are in the mod's repository, [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat).
+- The licence is [MIT](LICENSE). It does not cover the mods and other people's pictures, which are listed in [CREDITS](CREDITS.md).
 
 ---
 
-<sub>Технічна частина: ця сторінка — джерело автооновлення у форматі [packwiz](https://packwiz.infra.link/). Моди з CurseForge і Modrinth тут не зберігаються — лише посилання на них.</sub>
+<sub>Technical note: this repository is the automatic update source in the [packwiz](https://packwiz.infra.link/) format. Mods from CurseForge and Modrinth are not stored here, only links to them.</sub>

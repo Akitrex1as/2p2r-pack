@@ -1,5 +1,5 @@
-**Що змінилось і навіщо:**
+**What changed and why:**
 
-**Як перевірено в грі:**
+**How it was checked in the game:**
 
-- [ ] запущено `python tools/refresh.py` (або потрібна допомога з цим)
+- [ ] `python tools/refresh.py` was run (or I need help with it)

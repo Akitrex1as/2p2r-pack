@@ -1,95 +1,95 @@
-# 📋 Зміни в збірці 2P2R
+# 📋 Changes in the 2P2R pack
 
-Найновіші зміни зверху. Збірка оновлюється сама під час запуску гри. Новий архів потрібен лише тоді, коли про це сказано окремо.
+Newest first. The pack updates itself when the game starts. You need a new archive only when an entry says so.
 
 ---
 
-## 20.12.2026 — оновлення збірки
+## 20.12.2026: pack update
 
-Рамка скляних панелей тепер проходить рівно по краю вікна з обох боків
+The frame of glass panes now runs exactly along the edge of the window on both sides.
 
-| Мод | Версія |
+| Mod | Version |
 |---|---|
-| 2P2Rcompat | нова збірка |
+| 2P2Rcompat | new build |
 
 ---
 
-## 19.12.2026 — оновлення збірки
+## 19.12.2026: pack update
 
-Між скляними панелями більше немає смуг. JEI не показує рецепти столу NASA, доки не знайдено креслення
+No more stripes between glass panes. JEI hides NASA Workbench recipes until you find the schematic.
 
-| Мод | Версія |
+| Mod | Version |
 |---|---|
-| 2P2Rcompat | нова збірка |
+| 2P2Rcompat | new build |
 
 ---
 
-## 19.12.2026 — оновлення збірки
+## 19.12.2026: pack update
 
-Джетпак більше не підіймається вище 328 блоків. Виправлено вічний екран подорожі, якщо перейти в інший світ з увімкненим джетпаком.
+The jetpack no longer climbs above 328 blocks. Fixed an endless travel screen when changing worlds with the jetpack on.
 
-| Мод | Версія |
+| Mod | Version |
 |---|---|
-| 2P2Rcompat | нова збірка |
+| 2P2Rcompat | new build |
 
 ---
 
-## 19.12.2026 — тексти посібника
+## 19.12.2026: guide texts
 
-У посібнику й повідомленнях гри тепер скрізь «факел» замість «смолоскип».
+The guide and the game's messages now use one Ukrainian word for torch everywhere.
 
 ---
 
-## 19.12.2026 — оновлення збірки
+## 19.12.2026: pack update
 
-Звук пилової бурі на Марсі тепер менше навантажує процесор. Решта змін – порядок у коді мода.
+The sound of dust storms on Mars now takes less processor time. The rest is tidying up in the mod's code.
 
-| Мод | Версія |
+| Mod | Version |
 |---|---|
-| 2P2Rcompat | нова збірка |
+| 2P2Rcompat | new build |
 
 ---
 
-## 19.12.2026 — оновлення збірки
+## 19.12.2026: pack update
 
-Виправлено ракети: якщо дві летять в одну точку, друга більше не зависає після вибуху першої.
+Fixed missiles: when two fly at the same point, the second no longer freezes after the first one explodes.
 
-| Мод | Версія |
+| Mod | Version |
 |---|---|
-| 2P2Rcompat | нова збірка |
+| 2P2Rcompat | new build |
 
 ---
 
-## 18.12.2026 — оновлення збірки
+## 18.12.2026: pack update
 
-У налаштуваннях гри з'явилась кнопка «Візуальні ефекти...»: там можна вимкнути червоний екран за низького здоров'я та інші ефекти. Перекладено п'ять повідомлень про смерть.
+The game options have a new button, Visual Effects...: it lets you turn off the red screen at low health and other effects. Five death messages are translated.
 
-Виправлено відродження: якщо на Землі немає ліжка, після смерті ти з'явишся на спавні Землі, а не на Місяці чи іншій планеті.
+Fixed respawning: if you have no bed on Earth, you now appear at the Earth's spawn after death, not on the Moon or another planet.
 
-| Мод | Версія |
+| Mod | Version |
 |---|---|
-| 2P2Rcompat | нова збірка |
+| 2P2Rcompat | new build |
 
 ---
 
-## 18.12.2026 — оновлення збірки
+## 18.12.2026: pack update
 
-Автооновлення cleanroom
+Cleanroom now updates automatically.
 
-Під час першого запуску з'явиться вікно «Cleanroom оновлено». Натисни «Гаразд» і запусти гру ще раз. Новий архів не потрібен.
+On the first launch a window says that Cleanroom was updated. Close it and start the game again. You don't need a new archive.
 
-| Мод | Версія |
+| Mod | Version |
 |---|---|
 | Cleanroom | 0.7.20-alpha |
 | AntiqueAtlasAutoMarker | 1.6.2.1 |
 
 ---
 
-## 18.12.2026 — оновлення модів
+## 18.12.2026: mod updates
 
-Збірка оновиться сама, новий архів не потрібен.
+The pack updates itself, you don't need a new archive.
 
-| Мод | Версія |
+| Mod | Version |
 |---|---|
 | Better End Cities | 1.10.17 |
 | Better Monuments | 1.12.0 |
@@ -97,91 +97,91 @@
 
 ---
 
-## 13.12.2026 — Cleanroom 0.7.20 (потрібен новий інстанс)
+## 13.12.2026: Cleanroom 0.7.20 (a new instance is needed)
 
-> ⚠️ Сервер перейшов на **Cleanroom 0.7.20** і старі інстанси не пускає. Напиши боту `/join` і свій нік. Він надішле новий `2P2R.zip`: імпортуй його в Prism (**Додати екземпляр → Імпорт**) і заходь із нового інстансу.
-> Щоб зберегти свої клавіші й графіку, скопіюй `options.txt` зі старого інстансу в теку `minecraft` нового.
+> ⚠️ The server has moved to **Cleanroom 0.7.20** and does not let old instances in. Send the bot `/join` and your name. It sends a new `2P2R.zip`: import it into Prism (**Add Instance → Import**) and play from the new instance.
+> To keep your keys and graphics settings, copy `options.txt` from the old instance into the new one's `minecraft` folder.
 
-### 🚀 Космос
+### 🚀 Space
 
-**Бойові ракети**
-- Збираються у складальнику ракет GalaxySpace з деталей ракет Galacticraft. Потрібне креслення ракети (буває у скринях данжів на Місяці) і будь-який блок TNT як бойова частина.
-- Текстура ракети показує, яка бойова частина встановлена.
-- Пуск — з нової вкладки «Пуск» у Центрі керування польотами (Galactic Research). Там вибираєш ракету на сусідньому стартовому майданчику, корпус і координати X/Z. Під час роботи вкладки JEI і миша лишаються на місці.
-- Якщо для пуску чогось бракує, вимогу видно червоним.
-- Від чужих ракет захищає лазерна турель із радаром. Протиракетна оборона сама завантажує чанки на шляху ракети від пуску.
-- Ядерний вибух Fun TNT лишає зону радіації на 3 ігрові дні.
-- У Книзі інструкцій новий розділ «Бойові ракети» з трьома схемами.
+**Combat missiles**
+- Built in GalaxySpace's Rocket Assembly from Galacticraft rocket parts. You need a missile schematic (found in Moon dungeon chests) and any TNT block as the warhead.
+- The missile's texture shows which warhead it carries.
+- Launch from the new Launch tab in the Mission Control Station (Galactic Research). Pick a missile on a nearby launch pad, the body and the X/Z coordinates. JEI and the mouse stay where they are while the tab is open.
+- Anything missing for a launch is shown in red.
+- A laser turret with a radar protects you from other players' missiles. The defence loads the chunks along the missile's path from the moment of launch.
+- A Fun TNT nuclear explosion leaves a radiation zone for 3 game days.
+- The instruction book has a new chapter on combat missiles with three diagrams.
 
-**Атлас**
-- 18 нових значків. Споруди Galacticraft і GalaxySpace та космічні руїни позначаються на атласі самі.
+**Atlas**
+- 18 new markers. Galacticraft and GalaxySpace structures and space ruins are marked on the atlas automatically.
 
-**Скафандр і реактивний ранець**
-- Модуль орієнтації більше не крафтиться. Його сторінка у верстаті NASA відкривається кресленням, яке трапляється лише у скринях міст Енду (приблизно в кожній п'ятій).
-- Реактивний ранець без модулів, спрямований убік, дає звичайне плавання у воді (2,5 м/с): лише власні зусилля, енергія не витрачається.
-- Удар на швидкості понад 20 м/с повністю розряджає ранець і може його підірвати. Що сильніший удар і повніший заряд, то вищий шанс. Вибух знищує ранець і ламає блоки довкола, а власника тяжко або смертельно ранить.
-- Гравітаційне поле більше не ховається за рукавами скафандра.
-- Модуль прискорювачів: опис тепер правдивий, бо на землі він майже подвоює швидкість бігу (з 5,4 до 10,1 блока за секунду).
+**Space suit and jetpack**
+- The Orientation Module is no longer crafted from a plain recipe. A schematic opens its page in the NASA Workbench, and the schematic is found only in End city chests (about one in five).
+- Without modules, a jetpack pointed sideways gives ordinary swimming in water (2.5 m/s): only your own effort, no energy used.
+- A hit at more than 20 m/s drains the jetpack completely and can blow it up. The harder the hit and the fuller the charge, the higher the chance. The explosion destroys the jetpack, breaks blocks around it and badly or fatally hurts its owner.
+- The gravity field no longer hides behind the suit's sleeves.
+- Booster module: the description is now true. On the ground it almost doubles running speed (from 5.4 to 10.1 blocks per second).
 
-**Світи без атмосфери**
-- Гази розвіюються, якщо над ними відкрите небо.
-- Дим і пил розлітаються там, де немає повітря.
+**Worlds without an atmosphere**
+- Gases disperse if there is open sky above them.
+- Smoke and dust fly apart where there is no air.
 
-### ❄️ Світ
+### ❄️ World
 
-**Сніг (Snow! Real Magic)**
-- Сніг лягає на нижні сходи й плити.
-- Він вкриває верх парканів, стін і шибок, стікає по боках блоків і припорошує листя рослин.
-- У холоді сніг поволі засипає сусідні рослини.
-- Сніг наметає в ями, а під час снігопаду стоїть туман.
-- Під сніг ховаються також квіти Future MC, саджанці Quark і світні гриби.
-- Іній на вікнах (Dynamic Surroundings) намальований пікселями 16×16. Він видимий і за снігом, і на засніжених шибках.
+**Snow (Snow! Real Magic)**
+- Snow settles on lower stairs and slabs.
+- It covers the tops of fences, walls and panes, runs down the sides of blocks and dusts the leaves of plants.
+- In the cold, snow slowly buries nearby plants.
+- Snow drifts into hollows, and there is fog while it snows.
+- Future MC flowers, Quark saplings and glowing mushrooms can be covered by snow too.
+- Frost on windows (Dynamic Surroundings) is drawn in 16×16 pixels. You can see it behind snow and on snowy panes.
 
-**Лід**
-- Лід тане там, де спекотно.
-  - У пустелях, месах і саванах він перетворюється на воду.
-  - У Незері й на дуже гарячих планетах він випаровується.
-- Крижана дорога через Незер більше не дає 320 блоків за секунду.
-- Утрамбований лід, щільний лід і лід Міранди в пустелях, месах і саванах не тануть. Тож рідкісний утрамбований лід знадобиться для човнової дороги через пустелю. У Незері й на дуже гарячих планетах випаровуються і вони.
+**Ice**
+- Ice melts where it is hot.
+  - In deserts, mesas and savannas it turns into water.
+  - In the Nether and on very hot planets it evaporates.
+- An ice road through the Nether no longer gives 320 blocks per second.
+- Packed ice, dense ice and Miranda's ice don't melt in deserts, mesas and savannas, so rare packed ice is worth keeping for a boat road through a desert. In the Nether and on very hot planets they evaporate as well.
 
-**Інше у світі**
-- Елітри працюють і в Незері.
-- Феєрверки складаються по 16 (раніше по 3).
-- Оновлено міста Енду (Better End Cities 1.10.16) і океанічні пам'ятки (Better Monuments 1.11.16).
+**Other changes in the world**
+- Elytra work in the Nether too.
+- Fireworks stack to 16 (3 before).
+- Updated End cities (Better End Cities 1.10.16) and ocean monuments (Better Monuments 1.11.16).
 
-### ⌨️ Клавіші
+### ⌨️ Keys
 
-- Нова розкладка без цифрового блоку й без конфліктів KeyWizard. Вона підставляється сама один раз, під час першого запуску.
-- **Hwyla:** `O` — показати чи сховати підказку. `Shift+R` і `Shift+U` — рецепт і використання блоку, на який дивишся.
+- A new key layout without the numeric keypad and without KeyWizard conflicts. It is applied once, on the first launch.
+- **Hwyla:** `O` shows or hides the tooltip. `Shift+R` and `Shift+U` show the recipe and uses of the block you look at.
 - **FPS Reducer:** `End`.
-- Назви клавіш скафандра GalaxySpace (увімкнення модулів шолома, нагрудника, наголінників і чобіт) і профайлера Flare тепер перекладені.
-- Повний список клавіш є на [вікі](https://akitrex1as.github.io/2p2r-wiki/).
+- The key names of the GalaxySpace suit (helmet, chestplate, leggings and boots modules) and of the Flare profiler are now translated.
+- The full list of keys is in the [encyclopedia](https://akitrex1as.github.io/2p2r-wiki/).
 
-### 🖥 Інтерфейс і переклад
+### 🖥 Interface and translation
 
-- Українською тепер:
-  - список модів Cleanroom;
-  - налаштування Forge;
-  - команди `/forge`.
-- Переклад More Sound Config і Celeritas Extra.
-- Кнопка вибору пристрою виведення звуку стоїть поруч із «Субтитрами». Кнопка «Готово» знову на екрані.
-- Кнопка «Додаткові налаштування» Celeritas Extra перенесена в рядок із «Готово» і більше не закриває налаштування відео.
-- Скафандр скрізь називається «скафандр».
-- Назви предметів узгоджено:
-  - рівні сховищ енергії й кисню;
-  - «сучасний», «базовий», «важкий», «міцний»;
-  - важка пластина, баггі, тераформер;
-  - кабелі, кисневі балони, паливо.
-- Виправлено помилки перекладу (бамбук, нікелева руда, «64 TNT», одруківки).
-- Книга інструкцій і досягнення вживають ті самі назви, що й гра.
-- Підказки під час завантаження: додано № 36–42.
+- Now in Ukrainian:
+  - Cleanroom's mod list;
+  - Forge settings;
+  - the `/forge` commands.
+- More Sound Config and Celeritas Extra are translated.
+- The button that picks the sound output device stands next to Subtitles. The Done button is on the screen again.
+- The Celeritas Extra settings button moved into the row with Done and no longer closes the video settings.
+- The space suit has one Ukrainian name everywhere.
+- Item names now agree with each other:
+  - energy and oxygen storage tiers;
+  - the words for advanced, basic, heavy and heavy-duty;
+  - heavy plates, the buggy, the terraformer;
+  - cables, oxygen tanks, fuel.
+- Fixed translation mistakes (bamboo, nickel ore, "64 TNT", typos).
+- The instruction book and the advancements use the same names as the game.
+- Loading tips: added numbers 36–42.
 
-### ⚙️ Технічне
+### ⚙️ Technical
 
-- Cleanroom 0.7.20 (раніше 0.7.14).
-- Оновлено моди:
+- Cleanroom 0.7.20 (0.7.14 before).
+- Updated mods:
 
-  | Мод | Версія |
+  | Mod | Version |
   |---|---|
   | Pulsar | 0.7.7 |
   | TONI's Structure Lib | 1.4.0 |
@@ -189,9 +189,9 @@
   | MixinBooter | 12.7 |
   | Dynamic Surroundings + OreLib | 4.0.1 + 3.6.0.2 |
 
-- Додано More Sound Config.
+- Added More Sound Config.
 - Nothirium:
-  - секції навколо камери будуються в окремих потоках;
-  - перебудова секції не починається спочатку, якщо секцію позначили ще раз.
-- Динамічне світло оновлюється приблизно 60 разів на секунду, тож факел у руці світить плавно й не блимає.
-- Сервер перевіряє версію Cleanroom під час входу. Застарілий клієнт отримує пояснення, як оновитися.
+  - sections around the camera are built in separate threads;
+  - rebuilding a section no longer starts over when the section is marked again.
+- Dynamic light updates about 60 times a second, so a torch in the hand shines smoothly and doesn't flicker.
+- The server checks the Cleanroom version when you join. An outdated client is told how to update.

@@ -1,23 +1,23 @@
-# Як допомогти збірці
+# How to help the pack
 
-Програмувати не обов'язково. Найпростіше – створити [issue](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose) з помилкою чи ідеєю.
+You don't have to write code. The easiest way is to open an [issue](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose) with a bug or an idea, in English or Ukrainian.
 
-Хочеш змінити щось сам – рецепт, текст, налаштування, досягнення:
+To change a recipe, a text, a setting or an advancement yourself:
 
-1. Зроби форк і зміни файл. Де що лежить, описано у [вікі](https://github.com/Akitrex1as/2p2r-pack/wiki).
-2. Перевір зміну в грі, у копії екземпляра 2P2R.
-3. Запусти `python tools/refresh.py`. Він оновить контрольні суми в `index.toml` і `pack.toml`.
-4. Відкрий pull request: що змінилось, навіщо, як перевірено.
+1. Fork the repository and edit the file. The [wiki](https://github.com/Akitrex1as/2p2r-pack/wiki) explains where things are.
+2. Check the change in the game, in a copy of the 2P2R instance.
+3. Run `python tools/refresh.py`. It updates the checksums in `index.toml` and `pack.toml`.
+4. Open a pull request: what changed, why, and how you checked it.
 
-Редагуєш просто на сайті GitHub і не можеш запустити скрипт – так і напиши, суми оновить власник. Доти перевірка буде червоною, це нормально.
+Editing on the GitHub website and can't run the script? Say so, and the owner will update the checksums. Until then the check is red, which is fine.
 
-## Правила
+## Rules
 
-- Одна зміна – один pull request.
-- Прийнята зміна одразу потрапляє до всіх гравців. Тому спершу перевірка, потім pull request.
-- Файли модів (`.jar`) сюди не додаємо, лише посилання. Новий мод спершу запропонуй в issue.
-- Збірка має нормально працювати з 4 ГБ пам'яті.
-- Тексти – українською, назви предметів такі самі, як у грі.
-- Твоя зміна виходить під ліцензією [MIT](LICENSE), як і вся збірка. Чужі картинки й тексти додавай лише з дозволу автора і впиши їх у [CREDITS](CREDITS.md).
+- One change, one pull request.
+- A merged change reaches every player at once, so check first and open the pull request after.
+- Mod files (`.jar`) are not added here, only links. Suggest a new mod in an issue first.
+- The pack must run well with 4 GB of memory.
+- In-game texts are in Ukrainian, with item names exactly as they appear in the game.
+- Your change is released under the [MIT](LICENSE) licence, like the whole pack. Add other people's pictures and texts only with their permission, and list them in [CREDITS](CREDITS.md).
 
-Ракети, джетпак, руїни, виправлення чужих модів і переклад їхніх написів живуть в окремому репозиторії – [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat).
+Missiles, the jetpack, ruins, fixes for other mods and translations of their texts live in a separate repository, [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat).

@@ -1,16 +1,16 @@
-# Чужі матеріали
+# Other people's work
 
-Ліцензія [MIT](LICENSE) діє на те, що зроблено для збірки: скрипти, тексти, рецепти, досягнення, переклади, налаштування й інструменти. На матеріали нижче діють ліцензії їхніх авторів.
+The [MIT](LICENSE) licence covers what was made for the pack: scripts, texts, recipes, advancements, translations, settings and tools. The material below stays under its authors' licences.
 
-| Файли | Чиї |
+| Files | Whose |
 |---|---|
-| моди у `mods/*.pw.toml` | автори модів. Тут лише посилання, самі файли гра завантажує з CurseForge і Modrinth |
-| `mods/2P2Rcompat-1.0.0.jar` | власний мод збірки, MIT. Чужі ресурси в ньому перелічено в [його CREDITS](https://github.com/Akitrex1as/2p2rcompat/blob/main/CREDITS.md) |
-| `launcher/patches/` | [Cleanroom](https://github.com/CleanroomMC/Cleanroom), опис версії для лаунчера |
-| `resources/testbook/images/` | картинки довідника. Частина взята зі сторінок модів (наприклад, Quark) та з інтернету |
-| `config/customloadingscreen/textures/` | текстури мода Custom Loading Screen |
-| стандартні файли в `config/` | автори відповідних модів |
+| mods in `mods/*.pw.toml` | the mods' authors. Only links are kept here; the game downloads the files from CurseForge and Modrinth |
+| `mods/2P2Rcompat-1.0.0.jar` | the pack's own mod, MIT. Other people's resources in it are listed in [its CREDITS](https://github.com/Akitrex1as/2p2rcompat/blob/main/CREDITS.md) |
+| `launcher/patches/` | [Cleanroom](https://github.com/CleanroomMC/Cleanroom), the version description for the launcher |
+| `resources/testbook/images/` | pictures in the handbook. Some come from mod pages (Quark, for example) and from the internet |
+| `config/customloadingscreen/textures/` | textures of the Custom Loading Screen mod |
+| default files in `config/` | the authors of those mods |
 
-Minecraft належить Mojang. Збірка не є офіційним продуктом Minecraft і не пов'язана з Mojang чи Microsoft.
+Minecraft belongs to Mojang. The pack is not an official Minecraft product and is not connected with Mojang or Microsoft.
 
-Тут твоя робота, а тебе не вказано, або ти хочеш, щоб її прибрали? [Напиши сюди](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose).
+Is your work here without your name, or do you want it removed? [Write here](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose).

@@ -1,9 +1,9 @@
-"""Оновлює index.toml і pack.toml після будь-якої зміни у збірці (те саме, що робить `packwiz refresh`).
+"""Updates index.toml and pack.toml after any change in the pack (the same as `packwiz refresh`).
 
-  python tools/refresh.py           перерахувати суми, вписати нові файли, викреслити видалені
-  python tools/refresh.py --check   лише перевірити (це робить GitHub для кожної запропонованої зміни)
+  python tools/refresh.py           recalculate the sums, add new files, drop deleted ones
+  python tools/refresh.py --check   only check (GitHub does this for every proposed change)
 
-Гра звіряє кожен файл із сумою в index.toml. Якщо вони не збігаються, збірка не оновиться в жодного гравця.
+The game compares every file with its sum in index.toml. If they differ, the pack updates for no player at all.
 """
 import hashlib, json, os, re, sys
 
@@ -12,7 +12,7 @@ for stream in (sys.stdout, sys.stderr):
 PACK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX, MAIN = os.path.join(PACK, "index.toml"), os.path.join(PACK, "pack.toml")
 NOT_LISTED = {"index.toml", "pack.toml", ".packwizignore", ".gitattributes"}
-OWN_JARS = {"mods/2P2Rcompat-1.0.0.jar"}  # решта модів - лише посилання (*.pw.toml), самі файли сюди не кладемо
+OWN_JARS = {"mods/2P2Rcompat-1.0.0.jar"}  # other mods are links only (*.pw.toml), their files are not kept here
 
 
 def sha256(data):
@@ -25,7 +25,7 @@ def read(path):
 
 
 def pack_files():
-    """Файли, які отримують гравці: усе, крім службового та записаного в .packwizignore."""
+    """The files players get: everything except service files and those in .packwizignore."""
     ignored = [p.strip("/") for p in read(os.path.join(PACK, ".packwizignore")).decode("utf-8").split()]
     found = []
     for folder, dirs, names in os.walk(PACK):
@@ -54,14 +54,14 @@ def main():
     files = pack_files()
     jars = [f for f in files if f.endswith((".jar", ".exe", ".bat", ".dll")) and f not in OWN_JARS]
     if jars:
-        sys.exit("Таких файлів у збірці бути не може, мод додають посиланням (*.pw.toml): " + ", ".join(jars))
+        sys.exit("Such files can't be in the pack, a mod is added as a link (*.pw.toml): " + ", ".join(jars))
     old = read(INDEX).decode("utf-8")
     before = listed(old)
-    known = [json.loads('"%s"' % name) for name in before]  # старий порядок лишається, щоб різниця була короткою
+    known = [json.loads('"%s"' % name) for name in before]  # the old order stays, to keep the diff short
     new = index_text([f for f in known if f in set(files)] + [f for f in files if f not in known])
     after = listed(new)
-    for word, names in (("новий", after.keys() - before.keys()), ("видалений", before.keys() - after.keys()),
-                        ("змінений", {f for f in after.keys() & before.keys() if after[f] != before[f]})):
+    for word, names in (("new", after.keys() - before.keys()), ("deleted", before.keys() - after.keys()),
+                        ("changed", {f for f in after.keys() & before.keys() if after[f] != before[f]})):
         for name in sorted(names):
             print("%s: %s" % (word, name))
     pack = read(MAIN).decode("utf-8")
@@ -69,15 +69,15 @@ def main():
         new = old
     fixed = re.sub(r'(\[index\][^\[]*?\nhash = ")\w+(")', lambda m: m[1] + sha256(new.encode("utf-8")) + m[2], pack, count=1)
     if pack == fixed:
-        print("Усе збігається, файлів:", len(files))
+        print("Everything matches, files:", len(files))
         return
     if "--check" in sys.argv:
-        sys.exit("index.toml не відповідає файлам. Запусти: python tools/refresh.py - і додай index.toml та pack.toml до зміни.")
+        sys.exit("index.toml does not match the files. Run python tools/refresh.py and add index.toml and pack.toml to the change.")
     with open(INDEX, "w", encoding="utf-8", newline="\n") as f:
         f.write(new)
     with open(MAIN, "w", encoding="utf-8", newline="") as f:
         f.write(fixed)
-    print("index.toml і pack.toml оновлено")
+    print("index.toml and pack.toml updated")
 
 
 main()

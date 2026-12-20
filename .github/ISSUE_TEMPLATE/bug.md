@@ -1,13 +1,13 @@
 ---
-name: Помилка
-about: Щось не працює, вилітає або не перекладено
+name: Bug
+about: Something doesn't work, crashes or isn't translated
 ---
-**Що сталося:**
+**What happened:**
 
-**Що мало статися:**
+**What should have happened:**
 
-**Як повторити:**
+**How to repeat it:**
 
-**Де:** одиночний світ чи сервер
+**Where:** single-player or the server
 
-Якщо гра вилетіла, додай файл із `minecraft/crash-reports` або `minecraft/logs/latest.log`. Спершу переглянь його: там можуть бути ім'я користувача комп'ютера й адреси.
+If the game crashed, attach the file from `minecraft/crash-reports` or `minecraft/logs/latest.log`. Look through it first: it may contain your computer's user name and addresses.

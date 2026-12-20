@@ -1,9 +1,9 @@
 ---
-name: Ідея або новий мод
-about: Що додати, змінити чи прибрати
+name: Idea or new mod
+about: What to add, change or remove
 ---
-**Що пропонуєш:**
+**What you suggest:**
 
-**Навіщо це збірці:**
+**Why the pack needs it:**
 
-**Якщо це мод:** посилання на CurseForge або Modrinth (потрібна версія для 1.12.2)
+**If it is a mod:** a CurseForge or Modrinth link (it needs a 1.12.2 version)
