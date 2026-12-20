@@ -6,6 +6,16 @@ Newest first. The pack updates itself when the game starts. You need a new archi
 
 ## 20.12.2026: pack update
 
+Fixed a crash caused by arrows and thrown items near bubble columns. The star map scrolls and lets you pick a star. No footstep sounds in a vacuum without the frequency module. On Titan smoke rises to the clouds. Phobos, Deimos and the sky seen from the Earth and Venus stations are drawn correctly. Preparation for shaders, which are still experimental.
+
+| Mod | Version |
+|---|---|
+| 2P2Rcompat | new build |
+
+---
+
+## 20.12.2026: pack update
+
 The frame of glass panes now runs exactly along the edge of the window on both sides.
 
 | Mod | Version |
